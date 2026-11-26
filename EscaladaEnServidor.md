@@ -176,7 +176,7 @@ cat /tmp/murd0ck/flag.txt
 ## 7. Flag
 
 ```text
-CYVIAN{d24fb3af96cfba292c5d37fe515eca9f}
+CYVIAN{FLAG}
 ```
 
 **Reto completado.**
