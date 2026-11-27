@@ -1,19 +1,22 @@
 <p align="center">
-  <a href="https://tzayadet.github.io/CTF/"><img src="docs/assets/ctf-arena.png" alt="Bandera morada con un símbolo de terminal verde en una arena de competición." width="100%"></a>
+  <a href="https://tzayadet.github.io/CTF/"><img src="docs/assets/ctf-arena.png" alt="Bandera morada con un símbolo de terminal verde frente al radar de una arena CTF." width="100%"></a>
 </p>
 
-# CTF Arena · Tzayadet
+<h1 align="center">CTF ARENA</h1>
 
-Write-ups de competición, retos de SQL y laboratorios de seguridad documentados por [Tzayadet](https://github.com/tzayadet).
+<p align="center">Write-ups de competición, retos de SQL y laboratorios de seguridad de <a href="https://github.com/tzayadet">Tzayadet</a>.</p>
 
-[![Abrir CTF Arena](https://img.shields.io/badge/Abrir-CTF%20Arena-C9FA58?style=for-the-badge&labelColor=181426)](https://tzayadet.github.io/CTF/)
-[![Equipos](https://img.shields.io/badge/Ver-Equipos-C5A7FF?style=for-the-badge&labelColor=181426)](#equipos)
+<p align="center">
+  <a href="https://tzayadet.github.io/CTF/"><img alt="Abrir CTF Arena" src="https://img.shields.io/badge/Abrir-CTF%20Arena-C9FA58?style=for-the-badge&amp;labelColor=181426"></a>
+  <a href="#índice"><img alt="Ir al índice de retos" src="https://img.shields.io/badge/Cat%C3%A1logo-38%20entradas-BE9BFC?style=for-the-badge&amp;labelColor=181426"></a>
+  <a href="#arachne--redr"><img alt="Ver Arachne en RedR" src="https://img.shields.io/badge/RedR-Arachne-F3A971?style=for-the-badge&amp;labelColor=181426"></a>
+</p>
 
-[Ver código del HTML](docs/index.html) · [Abrir HTML sin instalación](https://raw.githubusercontent.com/tzayadet/CTF/main/docs/index.html)
+---
 
 ## Índice
 
-38 entradas entre retos de competición, laboratorios y colecciones de ejercicios. Los retos de equipo enlazan a la clasificación cuando esa es la documentación disponible.
+Los enlaces abren el write-up, las notas, las soluciones o la clasificación de equipo según la documentación disponible.
 
 | Reto o práctica | Área | Plataforma o contexto | Equipo | Documentación |
 | --- | --- | --- | --- | --- |
@@ -56,6 +59,8 @@ Write-ups de competición, retos de SQL y laboratorios de seguridad documentados
 | Detección en SecOps | Detección | 8200 Cyber Bootcamp | — | [Ver laboratorio](https://github.com/tzayadet/8200Bootcamp/blob/main/03-secops-detect/README.md) |
 | Criptografía aplicada | Criptografía | 8200 Cyber Bootcamp | — | [Ver laboratorio](https://github.com/tzayadet/8200Bootcamp/blob/main/02-cryptography/README.md) |
 
+---
+
 ## Equipos
 
 ### Arachne · RedR
@@ -63,13 +68,11 @@ Write-ups de competición, retos de SQL y laboratorios de seguridad documentados
 Equipo de Tzayadet en la clasificación de RedReaper del 27 de noviembre de 2026. [Ver clasificación de Arachne.](https://qualification.redx.site/teams/216)
 
 <details>
-<summary>Ver captura de RedR</summary>
+<summary>Ver captura de la clasificación de RedR</summary>
 <p><a href="docs/assets/redr-arachne.png"><img src="docs/assets/redr-arachne.png" alt="Captura de RedReaper con el equipo Arachne, sus integrantes y los retos resueltos en la clasificación." width="700"></a></p>
 </details>
 
-## GitHub Pages
-
-El [workflow de Pages](.github/workflows/pages.yml) publica la carpeta `docs/`. Puedes descargar `docs/index.html` y abrirlo directamente en el navegador.
+---
 
 ## Alcance y atribución
 

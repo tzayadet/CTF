@@ -77,6 +77,64 @@
     @media(max-width:55rem){.entries{grid-template-columns:repeat(2,minmax(0,1fr))}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
     @media(max-width:36rem){.wrap{width:calc(100% - 1.5rem)}.nav{gap:.65rem}.hero .wrap{align-content:end;min-height:29rem;padding-bottom:1.7rem}.hero-art{object-position:82% center}.hero::after{background:linear-gradient(0deg,#100819 3%,#100819e0 37%,#10081928 78%)}.entries{grid-template-columns:1fr}.controls label:first-child{grid-column:1/-1}.controls button{grid-column:1/-1}.nav a:last-child{display:none}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+    :root{--ink:#0c0d15;--surface:#171522;--line:#383149;--lime:#ccfa59;--violet:#be9bfc;--display:"Barlow Condensed","Arial Narrow","Aptos Narrow",Impact,sans-serif}
+    body{background:radial-gradient(ellipse at 76% 4%,#272037 0,transparent 34rem),var(--ink)}
+    .wrap{width:min(100% - 3rem,92rem)}
+    .topbar{background:#100e19;border-bottom-color:#383149}
+    .topbar .wrap{min-height:4rem}
+    .mark{display:grid;place-items:center;min-width:2.25rem;aspect-ratio:1;border-color:#738d46;background:#242b1a}
+    .nav a{display:block;padding:.5rem 0}
+    .hero{margin:clamp(.85rem,2vw,1.75rem) auto 0;width:min(100% - 3rem,105rem);border:1px solid #57506a;border-bottom-color:#8ca646}
+    .hero .wrap{width:auto;margin-inline:clamp(1.4rem,5.1vw,5.5rem);min-height:clamp(26rem,33vw,39rem)}
+    .hero-art{object-position:77% 48%}
+    .hero::after{background:linear-gradient(90deg,#100819ec 0%,#100819cc 30%,#10081918 68%),linear-gradient(0deg,#0c0d1580 0%,transparent 28%)}
+    .hero-frame{position:absolute;inset:.65rem;z-index:1;pointer-events:none;background:
+      linear-gradient(var(--lime),var(--lime)) top left/1.75rem 2px,
+      linear-gradient(var(--lime),var(--lime)) top left/2px 1.75rem,
+      linear-gradient(var(--lime),var(--lime)) bottom right/1.75rem 2px,
+      linear-gradient(var(--lime),var(--lime)) bottom right/2px 1.75rem;background-repeat:no-repeat}
+    .hero .kicker{color:var(--violet);margin-bottom:1.1rem}
+    h1,h2{font-family:var(--display);text-transform:uppercase}
+    h1{font-size:clamp(4rem,9.7vw,9rem);font-weight:800;line-height:.84;letter-spacing:-.032em;margin-bottom:1.2rem}
+    h1 span{display:block}
+    h2{font-weight:800;letter-spacing:.015em;margin-bottom:.9rem}
+    .intro{line-height:1.45;max-width:25rem}
+    .cta{font:800 .84rem/1.4 var(--mono);padding:.88rem 1.2rem;clip-path:polygon(0 0,calc(100% - 12px) 0,100% 12px,100% 100%,0 100%)}
+    .cta:focus-visible{outline-offset:-5px;outline-color:var(--ink)}
+    .catalog{padding-top:clamp(2.3rem,5vw,4rem)}
+    .section-head{border-bottom:1px solid var(--line);margin-bottom:1rem;align-items:center}
+    .status{padding:.28rem .55rem;border-left:2px solid var(--lime);color:var(--lime);background:#20251b}
+    .controls{grid-template-columns:minmax(12rem,1.55fr) 1fr 1fr auto;background:linear-gradient(112deg,#1e182a,#15131f);margin-bottom:.65rem}
+    .controls input::placeholder{color:#aaa0b9;opacity:1}
+    .controls button{padding-inline:.85rem}
+    .quick{display:flex;align-items:center;flex-wrap:wrap;gap:.45rem;margin:0 0 1.15rem}
+    .quick button{font:700 .76rem/1.45 var(--mono);cursor:pointer;background:#151321;color:var(--muted);padding:.35rem .7rem;border:1px solid var(--line)}
+    .quick button:hover,.quick button[aria-pressed="true"]{border-color:#91ac4a;color:var(--lime);background:#22271b}
+    .entries{gap:.9rem}
+    .entry{position:relative;border-top:1px solid var(--line);border-left:2px solid var(--category);background:linear-gradient(155deg,#211a30,#14131f 78%)}
+    .entry::after{content:"";position:absolute;top:.45rem;right:.45rem;width:.45rem;height:.45rem;border-right:1px solid var(--category);border-top:1px solid var(--category);opacity:.55;pointer-events:none}
+    .entry article{padding:1rem 1rem .85rem}
+    .entry h3{font-size:1.23rem}
+    .entry article > a{width:100%;display:flex;align-items:center;justify-content:space-between;min-height:2rem;padding-top:.45rem;border-top:1px solid #383149;text-decoration:none}
+    .entry article > a:hover{text-decoration:underline}
+    .entry article > a span{color:var(--category)}
+    .teams h2{border-bottom:1px solid var(--line);padding-bottom:.65rem}
+    .team-card{border-left-color:#f3a971;background:radial-gradient(ellipse at 0 0,#392636,transparent 55%),var(--surface);padding:clamp(1rem,3vw,1.75rem)}
+    .team-card .kicker{color:#f3a971}
+    .team-card h3{font:800 clamp(2.3rem,5vw,4rem)/1 var(--display);text-transform:uppercase;letter-spacing:.04em}
+    .team-card details{border-top:1px solid var(--line);padding-top:.7rem}
+    @media(max-width:55rem){.controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:36rem){
+      .wrap,.hero{width:calc(100% - 1.5rem)}
+      .hero .wrap{width:auto;margin-inline:1.3rem;min-height:28rem;align-content:end;padding-bottom:1.6rem}
+      .hero-art{object-position:80% center}
+      .hero::after{background:linear-gradient(0deg,#100819 2%,#100819ed 29%,#10081938 70%,transparent)}
+      .hero .kicker{margin-bottom:.65rem}
+      h1{font-size:clamp(3.3rem,14vw,5rem);margin-bottom:.8rem}
+      h1 span{display:inline}
+      .intro{margin-bottom:.9rem}
+    }
   </style>
 </head>
 <body>
@@ -92,8 +150,10 @@
   <main id="inicio">
     <section class="hero" aria-labelledby="title">
       <div class="hero-fallback" aria-hidden="true"></div>
+      <div class="hero-frame" aria-hidden="true"></div>
       <img class="hero-art" src="https://raw.githubusercontent.com/tzayadet/CTF/main/docs/assets/ctf-arena.png" alt="" width="2172" height="724" fetchpriority="high">
       <div class="wrap">
+        <p class="kicker">Capture the Flag</p>
         <h1 id="title">CTF <span>Arena</span></h1>
         <p class="intro">Write-ups de competición, retos de SQL y laboratorios de seguridad de Tzayadet.</p>
         <a class="cta" href="#catalogo">Explorar el catálogo <span aria-hidden="true">↓</span></a>
@@ -109,6 +169,12 @@
         <label>Categoría <select id="categoria" aria-controls="entradas"><option value="">Todas las categorías</option><option value="crypto">Criptografía</option><option value="hunting">Detección y Threat Hunting</option><option value="dfir">DFIR</option><option value="linux">Linux</option><option value="misc">Misc</option><option value="osint">OSINT</option><option value="otros">Otros</option><option value="reverse">Reverse</option><option value="ia">Seguridad de IA</option><option value="red">Servicios de red</option><option value="simulacion">Simulación</option><option value="sql">SQL</option><option value="web">Web</option><option value="welcome">Welcome</option><option value="wifi">Wi-Fi</option><option value="windows">Windows</option></select></label>
         <label>Plataforma <select id="plataforma" aria-controls="entradas"><option value="">Todas las plataformas</option><option>8200 Cyber Bootcamp</option><option>Codewars</option><option>Hackviser</option><option>Kahoot</option><option>Laboratorio</option><option>Lakera</option><option>Lost at SQL</option><option>No Country</option><option>OverTheWire</option><option>Práctica de consultas</option><option>RedR · Noviembre 2026</option><option>Simulación formativa</option><option>Six Hack Academy</option><option>SQL Police Department</option><option>Umbral CTF</option><option>VulnHub</option><option>WiFiChallenge Lab</option></select></label>
         <button id="limpiar" type="button">Limpiar filtros</button>
+      </div>
+      <div class="quick" id="accesos" role="group" aria-label="Filtros rápidos" hidden>
+        <button type="button" data-filter="all" aria-pressed="true">Todo</button>
+        <button type="button" data-filter="redr" aria-pressed="false">RedR</button>
+        <button type="button" data-filter="sql" aria-pressed="false">SQL</button>
+        <button type="button" data-filter="dfir" aria-pressed="false">DFIR</button>
       </div>
       <ul class="entries" id="entradas">
         <li class="entry" data-category="welcome" data-platform="RedR · Noviembre 2026">
@@ -442,6 +508,8 @@
     const platform = document.querySelector("#plataforma");
     const result = document.querySelector("#resultado");
     const empty = document.querySelector("#sin-resultados");
+    const quickFilters = document.querySelectorAll("#accesos button");
+    const redrPlatform = "RedR · Noviembre 2026";
     const normalize = value => value.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
     const entries = [...document.querySelectorAll("#entradas > li")].map(card => ({
       card,
@@ -458,6 +526,11 @@
         card.hidden = !show;
         visible += Number(show);
       }
+      const active = platform.value === redrPlatform && !category.value ? "redr" :
+        !platform.value && (category.value || "all");
+      for (const button of quickFilters) {
+        button.setAttribute("aria-pressed", String(!search.value.trim() && active === button.dataset.filter));
+      }
       empty.hidden = visible > 0;
       result.textContent = visible === 1 ? "1 entrada" : visible + " entradas";
     }
@@ -469,6 +542,16 @@
       filter();
       search.focus();
     });
+    for (const button of quickFilters) {
+      button.addEventListener("click", () => {
+        const key = button.dataset.filter;
+        search.value = "";
+        category.value = key === "all" || key === "redr" ? "" : key;
+        platform.value = key === "redr" ? redrPlatform : "";
+        filter();
+      });
+    }
+    document.querySelector("#accesos").hidden = false;
     document.querySelector("#filtros").hidden = false;
     filter();
   </script>
