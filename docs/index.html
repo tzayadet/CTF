@@ -188,6 +188,29 @@
     @media(max-width:64rem){.entries[data-view="compact"] .entry article{grid-template-columns:1fr 1fr}.entries[data-view="compact"] .entry p{grid-column:1}.entries[data-view="compact"] .entry article > a{grid-column:2}}
     @media(max-width:36rem){.hero .wrap{min-height:29rem}.hero-frame{inset:.5rem}.hero-actions{gap:.45rem .8rem}.hero-link{font-size:.75rem}.topbar .wrap{min-height:3.7rem}.entries[data-view="compact"] .entry article{display:flex;align-items:start;gap:.35rem}.catalog-tools{align-items:center}.section-head .status{margin-bottom:.75rem}}
 
+
+    .entry-date{margin-left:auto;color:#d1bccf;font:650 .67rem/1.35 var(--mono);white-space:nowrap}
+    .note-library{padding:0 0 3rem}
+    .note-library:not(:has(.note:target)),.note:not(:target){display:none}
+    .note{position:relative;margin-inline:auto;max-width:68rem;border:1px solid #58486b;border-left:3px solid var(--lime);background:linear-gradient(145deg,#241a32,#15121f 75%);box-shadow:0 14px 38px #05030a80}
+    .note-back,.note-header,.note-body,.note-footer{padding-inline:clamp(1rem,4vw,2.25rem)}
+    .note-back{display:inline-block;color:var(--violet);margin-top:1.25rem;font:700 .8rem/1.4 var(--mono);text-underline-offset:.25em}
+    .note-header{padding-block:1.2rem 1.1rem;border-bottom:1px solid #5b476f}
+    .note-header h2{margin:.5rem 0 .65rem;overflow-wrap:anywhere}
+    .note-date{color:var(--lime);font:700 .78rem/1.45 var(--mono);margin:0}
+    .note-date span{color:var(--muted);margin-left:.65rem}
+    .note-body{display:grid;grid-template-columns:1fr 1fr;gap:1rem;padding-block:1.25rem}
+    .note-body section{min-width:0;border-left:1px solid #5e4b72;padding-left:.75rem}
+    .note-body h3{color:var(--violet);font:700 .8rem/1.45 var(--mono);margin-bottom:.35rem;text-transform:uppercase}
+    .note-body p{margin:0;max-width:63ch}
+    .note-body .note-code{grid-column:1/-1}
+    .note-code h3 span{color:var(--muted);font-size:.68rem}
+    .note-code pre{margin:0;background:#0b0912;border:1px solid #473a57;border-top:2px solid #93b24e;color:#deebb9;padding:.9rem;overflow:auto;font:.83rem/1.55 var(--mono)}
+    .note-footer{display:flex;flex-wrap:wrap;gap:.65rem 1.15rem;padding-block:.9rem;color:var(--lime)}
+    .note-footer a,.note-back:hover{color:var(--lime)}
+    .note-footer a{font-weight:700;text-underline-offset:.2em}
+    @media(max-width:41rem){.note-body{grid-template-columns:1fr}.entry-date{margin-left:0}}
+
   </style>
 </head>
 <body>
@@ -196,7 +219,7 @@
     <div class="wrap">
       <a class="brand" href="#inicio"><span class="mark" aria-hidden="true">&gt;_</span> TZAYADET / CTF</a>
       <nav class="nav" aria-label="Principal">
-        <a href="#catalogo">Catálogo</a><a href="#equipos">Equipos</a><a href="https://github.com/tzayadet/CTF">GitHub ↗</a>
+        <a href="#catalogo">Catálogo</a><a href="#equipos">Equipos</a><a href="https://github.com/tzayadet/CTF">GitHub →</a>
       </nav>
     </div>
   </header>
@@ -211,7 +234,7 @@
         <p class="intro">Write-ups de competición, retos y laboratorios de seguridad de Tzayadet.</p>
         <div class="hero-actions">
           <a class="cta" href="#catalogo">Explorar el catálogo <span aria-hidden="true">↓</span></a>
-          <a class="hero-link" href="#redr">Equipo Arachne <span aria-hidden="true">↘</span></a>
+          <a class="hero-link" href="#redr">Equipo Arachne <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -236,312 +259,931 @@
         <button class="view-toggle" id="vista" type="button" aria-controls="entradas" aria-pressed="false">Vista compacta</button>
       </div>
       <ul class="entries" id="entradas">
-        <li class="entry" data-category="welcome" data-platform="RedR · Noviembre 2026">
+        <li class="entry" id="reto-d-first-dig" data-category="welcome" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="meta"><span class="category">Welcome</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a></div>
+            <div class="meta"><span class="category">Welcome</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a><time class="entry-date" datetime="2026-11-27">27.11.2026</time></div>
             <h3>D · First Dig</h3>
             <p>Reto de bienvenida de la clasificación.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#d--10-puntos" aria-label="Ver — D · First Dig">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-d-first-dig" aria-label="Ver — D · First Dig">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="reverse" data-platform="RedR · Noviembre 2026">
+        <li class="entry" id="reto-gd-grave-digger" data-category="reverse" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="meta"><span class="category">Reverse</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a></div>
+            <div class="meta"><span class="category">Reverse</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a><time class="entry-date" datetime="2026-11-27">27.11.2026</time></div>
             <h3>GD · Grave Digger</h3>
             <p>Análisis estático de un ejecutable ELF.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#gd--reverse--100-puntos" aria-label="Ver — GD · Grave Digger">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-gd-grave-digger" aria-label="Ver — GD · Grave Digger">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="dfir" data-platform="RedR · Noviembre 2026">
+        <li class="entry" id="reto-hu-man-only-human" data-category="dfir" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="meta"><span class="category">DFIR</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a></div>
+            <div class="meta"><span class="category">DFIR</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a><time class="entry-date" datetime="2026-11-27">27.11.2026</time></div>
             <h3>hu.man? · only human??!</h3>
             <p>Análisis de audio WAV y lectura de un espectrograma.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#human--dfir--100-puntos" aria-label="Ver — hu.man? · only human??!">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-hu-man-only-human" aria-label="Ver — hu.man? · only human??!">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="misc" data-platform="RedR · Noviembre 2026">
+        <li class="entry" id="reto-ouija" data-category="misc" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="meta"><span class="category">Misc</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a></div>
+            <div class="meta"><span class="category">Misc</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a><time class="entry-date" datetime="2026-11-27">27.11.2026</time></div>
             <h3>Ouija</h3>
             <p>Resolución del equipo Arachne durante la clasificación.</p>
-            <a href="#redr" aria-label="Ver — Ouija">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-ouija" aria-label="Ver — Ouija">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="misc" data-platform="RedR · Noviembre 2026">
+        <li class="entry" id="reto-grave-automaton" data-category="misc" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="meta"><span class="category">Misc</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a></div>
+            <div class="meta"><span class="category">Misc</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a><time class="entry-date" datetime="2026-11-27">27.11.2026</time></div>
             <h3>Grave automaton</h3>
             <p>Resolución del equipo Arachne durante la clasificación.</p>
-            <a href="#redr" aria-label="Ver — Grave automaton">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-grave-automaton" aria-label="Ver — Grave automaton">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="misc" data-platform="RedR · Noviembre 2026">
+        <li class="entry" id="reto-tombstone-typeface" data-category="misc" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="meta"><span class="category">Misc</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a></div>
+            <div class="meta"><span class="category">Misc</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a><time class="entry-date" datetime="2026-11-27">27.11.2026</time></div>
             <h3>Tombstone typeface</h3>
             <p>Resolución del equipo Arachne durante la clasificación.</p>
-            <a href="#redr" aria-label="Ver — Tombstone typeface">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-tombstone-typeface" aria-label="Ver — Tombstone typeface">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="osint" data-platform="RedR · Noviembre 2026">
+        <li class="entry" id="reto-the-only-guests" data-category="osint" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a></div>
+            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a><time class="entry-date" datetime="2026-11-27">27.11.2026</time></div>
             <h3>The Only Guests</h3>
             <p>Resolución del equipo Arachne durante la clasificación.</p>
-            <a href="#redr" aria-label="Ver — The Only Guests">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-the-only-guests" aria-label="Ver — The Only Guests">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="osint" data-platform="RedR · Noviembre 2026">
+        <li class="entry" id="reto-ten-years-is-long-enough" data-category="osint" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a></div>
+            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a><time class="entry-date" datetime="2026-11-27">27.11.2026</time></div>
             <h3>Ten Years Is Long Enough</h3>
             <p>Resolución del equipo Arachne durante la clasificación.</p>
-            <a href="#redr" aria-label="Ver — Ten Years Is Long Enough">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-ten-years-is-long-enough" aria-label="Ver — Ten Years Is Long Enough">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="osint" data-platform="RedR · Noviembre 2026">
+        <li class="entry" id="reto-russian-zombi" data-category="osint" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a></div>
+            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a><time class="entry-date" datetime="2026-11-27">27.11.2026</time></div>
             <h3>Russian zombi</h3>
             <p>Resolución del equipo Arachne durante la clasificación.</p>
-            <a href="#redr" aria-label="Ver — Russian zombi">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-russian-zombi" aria-label="Ver — Russian zombi">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="osint" data-platform="RedR · Noviembre 2026">
+        <li class="entry" id="reto-ashes-in-the-water" data-category="osint" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a></div>
+            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Equipo Arachne</a><time class="entry-date" datetime="2026-11-27">27.11.2026</time></div>
             <h3>Ashes in the Water</h3>
             <p>Resolución del equipo Arachne durante la clasificación.</p>
-            <a href="#redr" aria-label="Ver — Ashes in the Water">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-ashes-in-the-water" aria-label="Ver — Ashes in the Water">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="linux" data-platform="OverTheWire">
+        <li class="entry" id="reto-bandit" data-category="linux" data-platform="OverTheWire">
           <article>
-            <div class="meta"><span class="category">Linux</span><span class="platform">OverTheWire</span></div>
+            <div class="meta"><span class="category">Linux</span><span class="platform">OverTheWire</span><time class="entry-date" datetime="2025-08-20">20.08.2025</time></div>
             <h3>Bandit</h3>
             <p>Retos progresivos de terminal, permisos y fundamentos Linux.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Bandit.md" aria-label="Ver — Bandit">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-bandit" aria-label="Ver — Bandit">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="linux" data-platform="Hackviser">
+        <li class="entry" id="reto-captain-linux" data-category="linux" data-platform="Hackviser">
           <article>
-            <div class="meta"><span class="category">Linux</span><span class="platform">Hackviser</span></div>
+            <div class="meta"><span class="category">Linux</span><span class="platform">Hackviser</span><time class="entry-date" datetime="2025-08-22">22.08.2025</time></div>
             <h3>Captain Linux</h3>
             <p>Enumeración y análisis en una máquina de laboratorio.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/CaptainLinux.md" aria-label="Ver — Captain Linux">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-captain-linux" aria-label="Ver — Captain Linux">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="linux" data-platform="VulnHub">
+        <li class="entry" id="reto-empire-breakout" data-category="linux" data-platform="VulnHub">
           <article>
-            <div class="meta"><span class="category">Linux</span><span class="platform">VulnHub</span></div>
+            <div class="meta"><span class="category">Linux</span><span class="platform">VulnHub</span><time class="entry-date" datetime="2025-08-09">09.08.2025</time></div>
             <h3>Empire Breakout</h3>
             <p>Reconocimiento y análisis de una máquina vulnerable de VulnHub.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/EmpireBreakout.md" aria-label="Ver — Empire Breakout">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-empire-breakout" aria-label="Ver — Empire Breakout">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="linux" data-platform="VulnHub">
+        <li class="entry" id="reto-the-planets-earth" data-category="linux" data-platform="VulnHub">
           <article>
-            <div class="meta"><span class="category">Linux</span><span class="platform">VulnHub</span></div>
+            <div class="meta"><span class="category">Linux</span><span class="platform">VulnHub</span><time class="entry-date" datetime="2026-11-12">12.11.2026</time></div>
             <h3>The Planets · Earth</h3>
             <p>Notas de resolución de la máquina Earth.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/ThePlanetsEarth.md" aria-label="Ver — The Planets · Earth">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-the-planets-earth" aria-label="Ver — The Planets · Earth">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="linux" data-platform="Umbral CTF">
+        <li class="entry" id="reto-escalada-en-el-servidor" data-category="linux" data-platform="Umbral CTF">
           <article>
-            <div class="meta"><span class="category">Linux</span><span class="platform">Umbral CTF</span></div>
+            <div class="meta"><span class="category">Linux</span><span class="platform">Umbral CTF</span><time class="entry-date" datetime="2026-11-26">26.11.2026</time></div>
             <h3>Escalada en el Servidor</h3>
             <p>Apuntes de acceso SSH y permisos en un servidor de prácticas.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/EscaladaEnServidor.md" aria-label="Ver — Escalada en el Servidor">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-escalada-en-el-servidor" aria-label="Ver — Escalada en el Servidor">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="windows" data-platform="Hackviser">
+        <li class="entry" id="reto-windows-rdc" data-category="windows" data-platform="Hackviser">
           <article>
-            <div class="meta"><span class="category">Windows</span><span class="platform">Hackviser</span></div>
+            <div class="meta"><span class="category">Windows</span><span class="platform">Hackviser</span><time class="entry-date" datetime="2025-08-23">23.08.2025</time></div>
             <h3>Windows RDC</h3>
             <p>Práctica de acceso remoto y administración en Windows.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Windows_RDC.md" aria-label="Ver — Windows RDC">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-windows-rdc" aria-label="Ver — Windows RDC">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="windows" data-platform="Hackviser">
+        <li class="entry" id="reto-windows-powershell" data-category="windows" data-platform="Hackviser">
           <article>
-            <div class="meta"><span class="category">Windows</span><span class="platform">Hackviser</span></div>
+            <div class="meta"><span class="category">Windows</span><span class="platform">Hackviser</span><time class="entry-date" datetime="2025-08-23">23.08.2025</time></div>
             <h3>Windows PowerShell</h3>
             <p>Uso de PowerShell en un entorno de prácticas.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Windows_Powershell.md" aria-label="Ver — Windows PowerShell">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-windows-powershell" aria-label="Ver — Windows PowerShell">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="web" data-platform="Six Hack Academy">
+        <li class="entry" id="reto-edgecache" data-category="web" data-platform="Six Hack Academy">
           <article>
-            <div class="meta"><span class="category">Web</span><span class="platform">Six Hack Academy</span></div>
+            <div class="meta"><span class="category">Web</span><span class="platform">Six Hack Academy</span><time class="entry-date" datetime="2026-07-08">08.07.2026</time></div>
             <h3>EdgeCache</h3>
             <p>Práctica de seguridad web centrada en el comportamiento de la caché.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/EdgeCache.md" aria-label="Ver — EdgeCache">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-edgecache" aria-label="Ver — EdgeCache">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="web" data-platform="Laboratorio" data-tags="sql">
+        <li class="entry" id="reto-boolean-based-sql-injection" data-category="web" data-platform="Laboratorio" data-tags="sql">
           <article>
-            <div class="meta"><span class="category">Web</span><span class="platform">Laboratorio</span></div>
+            <div class="meta"><span class="category">Web</span><span class="platform">Laboratorio</span><time class="entry-date" datetime="2025-08-23">23.08.2025</time></div>
             <h3>Boolean-based SQL Injection</h3>
             <p>Observaciones sobre consultas y respuestas booleanas.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/BooleanSQL_Injection.md" aria-label="Ver — Boolean-based SQL Injection">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-boolean-based-sql-injection" aria-label="Ver — Boolean-based SQL Injection">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="web" data-platform="Hackviser" data-tags="sql">
+        <li class="entry" id="reto-mysql-query-gate" data-category="web" data-platform="Hackviser" data-tags="sql">
           <article>
-            <div class="meta"><span class="category">Web</span><span class="platform">Hackviser</span></div>
+            <div class="meta"><span class="category">Web</span><span class="platform">Hackviser</span><time class="entry-date" datetime="2025-09-20">20.09.2025</time></div>
             <h3>MySQL Query Gate</h3>
             <p>Consultas MySQL y validación de entradas en un reto guiado.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/MySQL%20Query%20Gate.md" aria-label="Ver — MySQL Query Gate">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-mysql-query-gate" aria-label="Ver — MySQL Query Gate">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="web" data-platform="Laboratorio">
+        <li class="entry" id="reto-query-gate" data-category="web" data-platform="Laboratorio">
           <article>
-            <div class="meta"><span class="category">Web</span><span class="platform">Laboratorio</span></div>
+            <div class="meta"><span class="category">Web</span><span class="platform">Laboratorio</span><time class="entry-date" datetime="2025-08-23">23.08.2025</time></div>
             <h3>Query Gate</h3>
             <p>Laboratorio práctico sobre consultas web.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Query_Gate.md" aria-label="Ver — Query Gate">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-query-gate" aria-label="Ver — Query Gate">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="web" data-platform="Laboratorio">
+        <li class="entry" id="reto-secure-command" data-category="web" data-platform="Laboratorio">
           <article>
-            <div class="meta"><span class="category">Web</span><span class="platform">Laboratorio</span></div>
+            <div class="meta"><span class="category">Web</span><span class="platform">Laboratorio</span><time class="entry-date" datetime="2025-08-23">23.08.2025</time></div>
             <h3>Secure Command</h3>
             <p>Validación de entradas en una aplicación que ejecuta comandos.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Secure_Command.md" aria-label="Ver — Secure Command">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-secure-command" aria-label="Ver — Secure Command">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="sql" data-platform="Práctica de consultas">
+        <li class="entry" id="reto-sql-basics" data-category="sql" data-platform="Práctica de consultas">
           <article>
-            <div class="meta"><span class="category">SQL</span><span class="platform">Práctica de consultas</span></div>
+            <div class="meta"><span class="category">SQL</span><span class="platform">Práctica de consultas</span><time class="entry-date" datetime="2024-10-23">23.10.2024</time></div>
             <h3>SQL Basics</h3>
             <p>Apuntes y ejercicios de consultas, filtros, ordenación y agregaciones.</p>
-            <a href="https://github.com/tzayadet/SQL-Basics" aria-label="Ver — SQL Basics">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-sql-basics" aria-label="Ver — SQL Basics">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="sql" data-platform="SQL Police Department">
+        <li class="entry" id="reto-sql-police-department" data-category="sql" data-platform="SQL Police Department">
           <article>
-            <div class="meta"><span class="category">SQL</span><span class="platform">SQL Police Department</span></div>
+            <div class="meta"><span class="category">SQL</span><span class="platform">SQL Police Department</span><time class="entry-date" datetime="2024-07-02">02.07.2024</time></div>
             <h3>SQL Police Department</h3>
             <p>Diez ejercicios de consultas sobre una base de datos policial ficticia.</p>
-            <a href="https://github.com/tzayadet/SQL-Police-Department" aria-label="Ver — SQL Police Department">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-sql-police-department" aria-label="Ver — SQL Police Department">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="sql" data-platform="Lost at SQL">
+        <li class="entry" id="reto-lost-at-sql" data-category="sql" data-platform="Lost at SQL">
           <article>
-            <div class="meta"><span class="category">SQL</span><span class="platform">Lost at SQL</span></div>
+            <div class="meta"><span class="category">SQL</span><span class="platform">Lost at SQL</span><time class="entry-date" datetime="2024-07-02">02.07.2024</time></div>
             <h3>Lost at SQL</h3>
             <p>Ocho retos progresivos de SQL con una historia y una base de datos ficticia.</p>
-            <a href="https://github.com/tzayadet/SQL-Lost-at-SQL" aria-label="Ver — Lost at SQL">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-lost-at-sql" aria-label="Ver — Lost at SQL">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="sql" data-platform="Codewars">
+        <li class="entry" id="reto-sql-simple-where-and-order-by" data-category="sql" data-platform="Codewars">
           <article>
-            <div class="meta"><span class="category">SQL</span><span class="platform">Codewars</span></div>
+            <div class="meta"><span class="category">SQL</span><span class="platform">Codewars</span><time class="entry-date" datetime="2026-11-12">12.11.2026</time></div>
             <h3>SQL · Simple WHERE and ORDER BY</h3>
             <p>Solución al kata de filtrado y ordenación con WHERE y ORDER BY.</p>
-            <a href="https://github.com/tzayadet/Codewars/blob/main/sql_simple_where_order_by.sql" aria-label="Ver — SQL · Simple WHERE and ORDER BY">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-sql-simple-where-and-order-by" aria-label="Ver — SQL · Simple WHERE and ORDER BY">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="red" data-platform="Laboratorio">
+        <li class="entry" id="reto-proftpd-cve-2015-3306" data-category="red" data-platform="Laboratorio">
           <article>
-            <div class="meta"><span class="category">Servicios de red</span><span class="platform">Laboratorio</span></div>
+            <div class="meta"><span class="category">Servicios de red</span><span class="platform">Laboratorio</span><time class="entry-date" datetime="2025-09-20">20.09.2025</time></div>
             <h3>ProFTPD CVE-2015-3306</h3>
             <p>Análisis de una vulnerabilidad de ProFTPD en un entorno controlado.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/ProFTPD_CVE-2015-3306.md" aria-label="Ver — ProFTPD CVE-2015-3306">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-proftpd-cve-2015-3306" aria-label="Ver — ProFTPD CVE-2015-3306">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="red" data-platform="Laboratorio">
+        <li class="entry" id="reto-telnet-recon" data-category="red" data-platform="Laboratorio">
           <article>
-            <div class="meta"><span class="category">Servicios de red</span><span class="platform">Laboratorio</span></div>
+            <div class="meta"><span class="category">Servicios de red</span><span class="platform">Laboratorio</span><time class="entry-date" datetime="2025-08-23">23.08.2025</time></div>
             <h3>Telnet Recon</h3>
             <p>Reconocimiento de un servicio Telnet en laboratorio.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Telnet_Recon.md" aria-label="Ver — Telnet Recon">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-telnet-recon" aria-label="Ver — Telnet Recon">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="ia" data-platform="Lakera">
+        <li class="entry" id="reto-gandalf-ctf-ai" data-category="ia" data-platform="Lakera">
           <article>
-            <div class="meta"><span class="category">Seguridad de IA</span><span class="platform">Lakera</span></div>
+            <div class="meta"><span class="category">Seguridad de IA</span><span class="platform">Lakera</span><time class="entry-date" datetime="2025-09-19">19.09.2025</time></div>
             <h3>Gandalf CTF AI</h3>
             <p>Notas del CTF de Lakera sobre inyección de instrucciones.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Gandalf_CTF_AI.md" aria-label="Ver — Gandalf CTF AI">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-gandalf-ctf-ai" aria-label="Ver — Gandalf CTF AI">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="wifi" data-platform="WiFiChallenge Lab">
+        <li class="entry" id="reto-wifichallenge-lab-2025" data-category="wifi" data-platform="WiFiChallenge Lab">
           <article>
-            <div class="meta"><span class="category">Wi-Fi</span><span class="platform">WiFiChallenge Lab</span></div>
+            <div class="meta"><span class="category">Wi-Fi</span><span class="platform">WiFiChallenge Lab</span><time class="entry-date" datetime="2025-08-25">25.08.2025</time></div>
             <h3>WiFiChallenge Lab 2025</h3>
             <p>Prácticas de análisis y seguridad de redes inalámbricas.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/PentestingCTF.md" aria-label="Ver — WiFiChallenge Lab 2025">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-wifichallenge-lab-2025" aria-label="Ver — WiFiChallenge Lab 2025">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="hunting" data-platform="Laboratorio">
+        <li class="entry" id="reto-glass-sentinel" data-category="hunting" data-platform="Laboratorio">
           <article>
-            <div class="meta"><span class="category">Threat Hunting</span><span class="platform">Laboratorio</span></div>
+            <div class="meta"><span class="category">Threat Hunting</span><span class="platform">Laboratorio</span><time class="entry-date" datetime="2026-11-07">07.11.2026</time></div>
             <h3>Glass Sentinel</h3>
             <p>Ejercicio de detección que correlaciona fallos de autenticación y exportaciones de datos.</p>
-            <a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL" aria-label="Ver — Glass Sentinel">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-glass-sentinel" aria-label="Ver — Glass Sentinel">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="simulacion" data-platform="Simulación formativa">
+        <li class="entry" id="reto-ens-blackout" data-category="simulacion" data-platform="Simulación formativa">
           <article>
-            <div class="meta"><span class="category">Simulación</span><span class="platform">Simulación formativa</span></div>
+            <div class="meta"><span class="category">Simulación</span><span class="platform">Simulación formativa</span><time class="entry-date" datetime="2026-06-14">14.06.2026</time></div>
             <h3>ENS Blackout</h3>
             <p>Simulador interactivo de auditoría y gestión de riesgos según el ENS.</p>
-            <a href="https://github.com/tzayadet/ENS_Blackout" aria-label="Ver — ENS Blackout">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-ens-blackout" aria-label="Ver — ENS Blackout">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="simulacion" data-platform="No Country">
+        <li class="entry" id="reto-no-country-septiembre-2025" data-category="simulacion" data-platform="No Country">
           <article>
-            <div class="meta"><span class="category">Simulación</span><span class="platform">No Country</span></div>
+            <div class="meta"><span class="category">Simulación</span><span class="platform">No Country</span><time class="entry-date" datetime="2025-09-29">29.09.2025</time></div>
             <h3>No Country · Septiembre 2025</h3>
             <p>Informe de una simulación formativa.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/NoCountrySim_Sep25.md" aria-label="Ver — No Country · Septiembre 2025">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-no-country-septiembre-2025" aria-label="Ver — No Country · Septiembre 2025">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="otros" data-platform="Laboratorio">
+        <li class="entry" id="reto-command-challenge" data-category="otros" data-platform="Laboratorio">
           <article>
-            <div class="meta"><span class="category">Otros</span><span class="platform">Laboratorio</span></div>
+            <div class="meta"><span class="category">Otros</span><span class="platform">Laboratorio</span><time class="entry-date" datetime="2026-09-01">01.09.2026</time></div>
             <h3>Command Challenge</h3>
             <p>Ejercicios de terminal y análisis de resultados.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Command_Challenge.md" aria-label="Ver — Command Challenge">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-command-challenge" aria-label="Ver — Command Challenge">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="otros" data-platform="Kahoot">
+        <li class="entry" id="reto-it-challenge-kahoot-2025" data-category="otros" data-platform="Kahoot">
           <article>
-            <div class="meta"><span class="category">Otros</span><span class="platform">Kahoot</span></div>
+            <div class="meta"><span class="category">Otros</span><span class="platform">Kahoot</span><time class="entry-date" datetime="2025-11-28">28.11.2025</time></div>
             <h3>IT Challenge · Kahoot 2025</h3>
             <p>Apuntes de la actividad formativa.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/ITChallengeKahoot2025.md" aria-label="Ver — IT Challenge · Kahoot 2025">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-it-challenge-kahoot-2025" aria-label="Ver — IT Challenge · Kahoot 2025">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="dfir" data-platform="8200 Cyber Bootcamp">
+        <li class="entry" id="reto-respuesta-a-incidentes-y-forense" data-category="dfir" data-platform="8200 Cyber Bootcamp">
           <article>
-            <div class="meta"><span class="category">DFIR</span><span class="platform">8200 Cyber Bootcamp</span></div>
+            <div class="meta"><span class="category">DFIR</span><span class="platform">8200 Cyber Bootcamp</span><time class="entry-date" datetime="2026-09-03">03.09.2026</time></div>
             <h3>Respuesta a incidentes y forense</h3>
             <p>Laboratorio con evidencias, registros e informe forense.</p>
-            <a href="https://github.com/tzayadet/8200Bootcamp/blob/main/02-incident-resp-forensics/README.md" aria-label="Ver — Respuesta a incidentes y forense">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-respuesta-a-incidentes-y-forense" aria-label="Ver — Respuesta a incidentes y forense">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="hunting" data-platform="8200 Cyber Bootcamp">
+        <li class="entry" id="reto-deteccion-en-secops" data-category="hunting" data-platform="8200 Cyber Bootcamp">
           <article>
-            <div class="meta"><span class="category">Detección</span><span class="platform">8200 Cyber Bootcamp</span></div>
+            <div class="meta"><span class="category">Detección</span><span class="platform">8200 Cyber Bootcamp</span><time class="entry-date" datetime="2026-09-03">03.09.2026</time></div>
             <h3>Detección en SecOps</h3>
             <p>Práctica de detección con datos de laboratorio y reglas de análisis.</p>
-            <a href="https://github.com/tzayadet/8200Bootcamp/blob/main/03-secops-detect/README.md" aria-label="Ver — Detección en SecOps">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-deteccion-en-secops" aria-label="Ver — Detección en SecOps">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
-        <li class="entry" data-category="crypto" data-platform="8200 Cyber Bootcamp">
+        <li class="entry" id="reto-criptografia-aplicada" data-category="crypto" data-platform="8200 Cyber Bootcamp">
           <article>
-            <div class="meta"><span class="category">Criptografía</span><span class="platform">8200 Cyber Bootcamp</span></div>
+            <div class="meta"><span class="category">Criptografía</span><span class="platform">8200 Cyber Bootcamp</span><time class="entry-date" datetime="2026-09-03">03.09.2026</time></div>
             <h3>Criptografía aplicada</h3>
             <p>Ejercicios de criptografía con soluciones y pruebas.</p>
-            <a href="https://github.com/tzayadet/8200Bootcamp/blob/main/02-cryptography/README.md" aria-label="Ver — Criptografía aplicada">Ver <span aria-hidden="true">↗</span></a>
+            <a href="#ficha-criptografia-aplicada" aria-label="Ver — Criptografía aplicada">Ver <span aria-hidden="true">→</span></a>
           </article>
         </li>
       </ul>
       <p class="empty" id="sin-resultados" hidden>No hay entradas con esos filtros.</p>
+    </section>
+    <section class="note-library wrap" aria-label="Fichas de retos">
+      <article class="note" id="ficha-d-first-dig" aria-labelledby="nota-d-first-dig">
+        <a class="note-back" href="#reto-d-first-dig">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Welcome · RedR · Noviembre 2026</p>
+          <h2 id="nota-d-first-dig" tabindex="-1">D · First Dig</h2>
+          <p class="note-date"><time datetime="2026-11-27">27/11/2026</time> <span>Clasificación</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Objetivo</h3><p>Completar el reto de bienvenida de la clasificación.</p></section>
+          <section><h3>Pasos</h3><p>Abrí la ficha de bienvenida y registré la resolución del equipo.</p></section>
+          <section><h3>Herramientas</h3><p>Plataforma RedReaper</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#d--10-puntos">Ver fuente original</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-gd-grave-digger" aria-labelledby="nota-gd-grave-digger">
+        <a class="note-back" href="#reto-gd-grave-digger">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Reverse · RedR · Noviembre 2026</p>
+          <h2 id="nota-gd-grave-digger" tabindex="-1">GD · Grave Digger</h2>
+          <p class="note-date"><time datetime="2026-11-27">27/11/2026</time> <span>Clasificación</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Enunciado</h3><p>Something was buried here on a night without a moon.</p></section>
+          <section><h3>Pasos</h3><p>Identifiqué el ejecutable y revisé su formato y sus secciones antes de estudiar la validación.</p></section>
+          <section><h3>Herramientas</h3><p>readelf, objdump, Python 3</p></section>
+          <section class="note-code"><h3>Código <span>bash</span></h3><pre tabindex="0"><code>readelf -h grave_digger
+readelf -S grave_digger</code></pre></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#gd--reverse--100-puntos">Ver fuente original</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-hu-man-only-human" aria-labelledby="nota-hu-man-only-human">
+        <a class="note-back" href="#reto-hu-man-only-human">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">DFIR · RedR · Noviembre 2026</p>
+          <h2 id="nota-hu-man-only-human" tabindex="-1">hu.man? · only human??!</h2>
+          <p class="note-date"><time datetime="2026-11-27">27/11/2026</time> <span>Clasificación</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Enunciado</h3><p>sor.ry i ca.nt see!</p></section>
+          <section><h3>Pasos</h3><p>Revisé el WAV y comparé lo que mostraban las cadenas con el espectrograma.</p></section>
+          <section><h3>Herramientas</h3><p>strings, xxd, Python 3, NumPy</p></section>
+          <section class="note-code"><h3>Código <span>bash</span></h3><pre tabindex="0"><code>xxd -g 1 -s 0x70 -l 16 transmission.wav</code></pre></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#human--dfir--100-puntos">Ver fuente original</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-ouija" aria-labelledby="nota-ouija">
+        <a class="note-back" href="#reto-ouija">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Misc · RedR · Noviembre 2026</p>
+          <h2 id="nota-ouija" tabindex="-1">Ouija</h2>
+          <p class="note-date"><time datetime="2026-11-27">27/11/2026</time> <span>Clasificación</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Evidencia</h3><p>La clasificación registra la resolución del equipo. La evidencia disponible es la captura del evento.</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="#redr">Ver clasificación</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-grave-automaton" aria-labelledby="nota-grave-automaton">
+        <a class="note-back" href="#reto-grave-automaton">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Misc · RedR · Noviembre 2026</p>
+          <h2 id="nota-grave-automaton" tabindex="-1">Grave automaton</h2>
+          <p class="note-date"><time datetime="2026-11-27">27/11/2026</time> <span>Clasificación</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Evidencia</h3><p>La clasificación registra la resolución del equipo. La evidencia disponible es la captura del evento.</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="#redr">Ver clasificación</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-tombstone-typeface" aria-labelledby="nota-tombstone-typeface">
+        <a class="note-back" href="#reto-tombstone-typeface">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Misc · RedR · Noviembre 2026</p>
+          <h2 id="nota-tombstone-typeface" tabindex="-1">Tombstone typeface</h2>
+          <p class="note-date"><time datetime="2026-11-27">27/11/2026</time> <span>Clasificación</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Evidencia</h3><p>La clasificación registra la resolución del equipo. La evidencia disponible es la captura del evento.</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="#redr">Ver clasificación</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-the-only-guests" aria-labelledby="nota-the-only-guests">
+        <a class="note-back" href="#reto-the-only-guests">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">OSINT · RedR · Noviembre 2026</p>
+          <h2 id="nota-the-only-guests" tabindex="-1">The Only Guests</h2>
+          <p class="note-date"><time datetime="2026-11-27">27/11/2026</time> <span>Clasificación</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Evidencia</h3><p>La clasificación registra la resolución del equipo. La evidencia disponible es la captura del evento.</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="#redr">Ver clasificación</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-ten-years-is-long-enough" aria-labelledby="nota-ten-years-is-long-enough">
+        <a class="note-back" href="#reto-ten-years-is-long-enough">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">OSINT · RedR · Noviembre 2026</p>
+          <h2 id="nota-ten-years-is-long-enough" tabindex="-1">Ten Years Is Long Enough</h2>
+          <p class="note-date"><time datetime="2026-11-27">27/11/2026</time> <span>Clasificación</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Evidencia</h3><p>La clasificación registra la resolución del equipo. La evidencia disponible es la captura del evento.</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="#redr">Ver clasificación</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-russian-zombi" aria-labelledby="nota-russian-zombi">
+        <a class="note-back" href="#reto-russian-zombi">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">OSINT · RedR · Noviembre 2026</p>
+          <h2 id="nota-russian-zombi" tabindex="-1">Russian zombi</h2>
+          <p class="note-date"><time datetime="2026-11-27">27/11/2026</time> <span>Clasificación</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Evidencia</h3><p>La clasificación registra la resolución del equipo. La evidencia disponible es la captura del evento.</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="#redr">Ver clasificación</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-ashes-in-the-water" aria-labelledby="nota-ashes-in-the-water">
+        <a class="note-back" href="#reto-ashes-in-the-water">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">OSINT · RedR · Noviembre 2026</p>
+          <h2 id="nota-ashes-in-the-water" tabindex="-1">Ashes in the Water</h2>
+          <p class="note-date"><time datetime="2026-11-27">27/11/2026</time> <span>Clasificación</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Evidencia</h3><p>La clasificación registra la resolución del equipo. La evidencia disponible es la captura del evento.</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="#redr">Ver clasificación</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-bandit" aria-labelledby="nota-bandit">
+        <a class="note-back" href="#reto-bandit">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Linux · OverTheWire</p>
+          <h2 id="nota-bandit" tabindex="-1">Bandit</h2>
+          <p class="note-date"><time datetime="2025-08-20">20/08/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Las notas recorren los primeros niveles. Primero identifico el directorio de trabajo y los archivos disponibles y después elijo el comando de lectura.</p></section>
+          <section><h3>Herramientas</h3><p>Terminal Linux, SSH</p></section>
+          <section class="note-code"><h3>Código <span>bash</span></h3><pre tabindex="0"><code>pwd
+ls -la</code></pre></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/Bandit.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/4860deeef6761c4b29dd9a07d2c28e274ea485ca">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-captain-linux" aria-labelledby="nota-captain-linux">
+        <a class="note-back" href="#reto-captain-linux">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Linux · Hackviser</p>
+          <h2 id="nota-captain-linux" tabindex="-1">Captain Linux</h2>
+          <p class="note-date"><time datetime="2025-08-22">22/08/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Las preguntas piden ubicar archivos, contar palabras, leer la última línea y reconocer permisos. Las agrupé por la operación de terminal que resuelven.</p></section>
+          <section><h3>Herramientas</h3><p>Terminal Linux, wc, tail, grep, stat</p></section>
+          <section class="note-code"><h3>Código <span>bash</span></h3><pre tabindex="0"><code>wc -w archivo.txt
+tail -n 1 archivo.txt</code></pre></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/CaptainLinux.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/17bff3f6e79cd07548378a11568da0e65d29addf">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-empire-breakout" aria-labelledby="nota-empire-breakout">
+        <a class="note-back" href="#reto-empire-breakout">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Linux · VulnHub</p>
+          <h2 id="nota-empire-breakout" tabindex="-1">Empire Breakout</h2>
+          <p class="note-date"><time datetime="2025-08-09">09/08/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>El informe identifica credenciales expuestas y permisos excesivos en la máquina VulnHub. La revisión se centra en dónde se expone cada dato y qué configuración conviene corregir.</p></section>
+          <section><h3>Herramientas</h3><p>VulnHub, entorno Linux</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/EmpireBreakout.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/2561f5ee5aa43249d60e92876e96b73a510de2fe">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-the-planets-earth" aria-labelledby="nota-the-planets-earth">
+        <a class="note-back" href="#reto-the-planets-earth">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Linux · VulnHub</p>
+          <h2 id="nota-the-planets-earth" tabindex="-1">The Planets · Earth</h2>
+          <p class="note-date"><time datetime="2026-11-12">12/11/2026</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>La ficha documenta fallos de exposición y control de acceso en Earth. Las medidas propuestas cubren el almacenamiento de archivos, las credenciales y los permisos.</p></section>
+          <section><h3>Herramientas</h3><p>VulnHub, entorno Linux</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/ThePlanetsEarth.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/489581497151abe46edf29164ed60a85297c346d">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-escalada-en-el-servidor" aria-labelledby="nota-escalada-en-el-servidor">
+        <a class="note-back" href="#reto-escalada-en-el-servidor">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Linux · Umbral CTF</p>
+          <h2 id="nota-escalada-en-el-servidor" tabindex="-1">Escalada en el Servidor</h2>
+          <p class="note-date"><time datetime="2026-11-26">26/11/2026</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Revisé los permisos SUID, las capabilities y las tareas programadas para localizar diferencias entre la configuración esperada y la del laboratorio.</p></section>
+          <section><h3>Herramientas</h3><p>Linux, getcap, cron, stat</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/EscaladaEnServidor.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/0aac209475e689dc852c969f603a8b9ff2e078fd">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-windows-rdc" aria-labelledby="nota-windows-rdc">
+        <a class="note-back" href="#reto-windows-rdc">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Windows · Hackviser</p>
+          <h2 id="nota-windows-rdc" tabindex="-1">Windows RDC</h2>
+          <p class="note-date"><time datetime="2025-08-23">23/08/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Revisé usuarios, permisos de carpetas, servicios y procesos. Contrasté los programas de inicio y las reglas del firewall con lo que pedía el ejercicio.</p></section>
+          <section><h3>Herramientas</h3><p>Escritorio remoto, herramientas de Windows</p></section>
+          <section class="note-code"><h3>Código <span>powershell</span></h3><pre tabindex="0"><code>Get-Service | Select-Object -First 5</code></pre></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/Windows_RDC.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/9121b105d1262ee88ace9bda3ecbc273427cbc4c">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-windows-powershell" aria-labelledby="nota-windows-powershell">
+        <a class="note-back" href="#reto-windows-powershell">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Windows · Hackviser</p>
+          <h2 id="nota-windows-powershell" tabindex="-1">Windows PowerShell</h2>
+          <p class="note-date"><time datetime="2025-08-23">23/08/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Relacioné cada pregunta con un comando de PowerShell. Las notas cubren alias, procesos, servicios, grupos, sistema e historial de actualizaciones.</p></section>
+          <section><h3>Herramientas</h3><p>PowerShell</p></section>
+          <section class="note-code"><h3>Código <span>powershell</span></h3><pre tabindex="0"><code>Get-Alias
+Get-Process | Select-Object -First 5</code></pre></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/Windows_Powershell.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/953c0ee06539922236d3c1a7e1b162fb8aa2de3d">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-edgecache" aria-labelledby="nota-edgecache">
+        <a class="note-back" href="#reto-edgecache">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Web · Six Hack Academy</p>
+          <h2 id="nota-edgecache" tabindex="-1">EdgeCache</h2>
+          <p class="note-date"><time datetime="2026-07-08">08/07/2026</time> <span>Fecha en el write-up</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Las notas analizan el tratamiento de entradas en el servidor web. La parte de mitigación propone revisar SSI y separar el contenido de usuario de las directivas del servidor.</p></section>
+          <section><h3>Herramientas</h3><p>Navegador, servidor web del laboratorio</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/EdgeCache.md">Ver fuente original</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-boolean-based-sql-injection" aria-labelledby="nota-boolean-based-sql-injection">
+        <a class="note-back" href="#reto-boolean-based-sql-injection">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Web · Laboratorio</p>
+          <h2 id="nota-boolean-based-sql-injection" tabindex="-1">Boolean-based SQL Injection</h2>
+          <p class="note-date"><time datetime="2025-08-23">23/08/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Comparé respuestas verdaderas y falsas del laboratorio. El punto para revisión es que una diferencia visible en la aplicación revela información sobre una consulta.</p></section>
+          <section><h3>Herramientas</h3><p>Aplicación web, base de datos del laboratorio</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/BooleanSQL_Injection.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/d3da7560a6142e77276bfdc8c17dbf4d684fd589">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-mysql-query-gate" aria-labelledby="nota-mysql-query-gate">
+        <a class="note-back" href="#reto-mysql-query-gate">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Web · Hackviser</p>
+          <h2 id="nota-mysql-query-gate" tabindex="-1">MySQL Query Gate</h2>
+          <p class="note-date"><time datetime="2025-09-20">20/09/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>La práctica documenta el efecto de una configuración de acceso demasiado permisiva. Para revisar el riesgo, separé los permisos de conexión de los permisos sobre tablas.</p></section>
+          <section><h3>Herramientas</h3><p>MySQL</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/MySQL%20Query%20Gate.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/21924f13a218872e6f967191278af0f3a94de557">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-query-gate" aria-labelledby="nota-query-gate">
+        <a class="note-back" href="#reto-query-gate">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Web · Laboratorio</p>
+          <h2 id="nota-query-gate" tabindex="-1">Query Gate</h2>
+          <p class="note-date"><time datetime="2025-08-23">23/08/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Las notas describen un ejercicio de inventario en un servicio SQL. El informe recoge la estructura observada y las conclusiones sobre su exposición.</p></section>
+          <section><h3>Herramientas</h3><p>Cliente SQL, entorno de laboratorio</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/Query_Gate.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/0f34f38769e83b268fbb417e6df0bd9511ad75fd">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-secure-command" aria-labelledby="nota-secure-command">
+        <a class="note-back" href="#reto-secure-command">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Web · Laboratorio</p>
+          <h2 id="nota-secure-command" tabindex="-1">Secure Command</h2>
+          <p class="note-date"><time datetime="2025-08-23">23/08/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>El informe revisa el contexto en que se ejecutan comandos y los permisos asignados. El hallazgo se entiende comparando las tareas autorizadas con el alcance real del acceso.</p></section>
+          <section><h3>Herramientas</h3><p>Linux, entorno de laboratorio</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/Secure_Command.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/de6b2e48970c4816e80b8c571311793660a7b702">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-sql-basics" aria-labelledby="nota-sql-basics">
+        <a class="note-back" href="#reto-sql-basics">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">SQL · Práctica de consultas</p>
+          <h2 id="nota-sql-basics" tabindex="-1">SQL Basics</h2>
+          <p class="note-date"><time datetime="2024-10-23">23/10/2024</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Las prácticas empiezan por seleccionar columnas. Continúan con filtros, ordenación y agregaciones sobre datos de ejemplo.</p></section>
+          <section><h3>Herramientas</h3><p>SQL</p></section>
+          <section class="note-code"><h3>Código <span>sql</span></h3><pre tabindex="0"><code>SELECT categoria, COUNT(*) AS total
+FROM muestra
+GROUP BY categoria
+ORDER BY total DESC;</code></pre></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/SQL-Basics">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/SQL-Basics/commit/f9ce5da24d8de1124a76d4352ff706216736c989">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-sql-police-department" aria-labelledby="nota-sql-police-department">
+        <a class="note-back" href="#reto-sql-police-department">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">SQL · SQL Police Department</p>
+          <h2 id="nota-sql-police-department" tabindex="-1">SQL Police Department</h2>
+          <p class="note-date"><time datetime="2024-07-02">02/07/2024</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Cada ejercicio plantea una pregunta sobre una base de datos de un departamento ficticio. Las consultas recorren filtros, agregaciones y relaciones entre tablas.</p></section>
+          <section><h3>Herramientas</h3><p>SQL</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/SQL-Police-Department">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/SQL-Police-Department/commit/6cda10f3ada3d2ba32e341b1b58fcb1dc2ba1361">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-lost-at-sql" aria-labelledby="nota-lost-at-sql">
+        <a class="note-back" href="#reto-lost-at-sql">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">SQL · Lost at SQL</p>
+          <h2 id="nota-lost-at-sql" tabindex="-1">Lost at SQL</h2>
+          <p class="note-date"><time datetime="2024-07-02">02/07/2024</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Ocho ejercicios enlazan una historia con consultas progresivas. Las soluciones numeradas permiten seguir la secuencia de la práctica.</p></section>
+          <section><h3>Herramientas</h3><p>SQL</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/SQL-Lost-at-SQL">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/SQL-Lost-at-SQL/commit/0a6d9fe44f4dfd2b0d8fd16e1e4ab4e8508f472c">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-sql-simple-where-and-order-by" aria-labelledby="nota-sql-simple-where-and-order-by">
+        <a class="note-back" href="#reto-sql-simple-where-and-order-by">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">SQL · Codewars</p>
+          <h2 id="nota-sql-simple-where-and-order-by" tabindex="-1">SQL · Simple WHERE and ORDER BY</h2>
+          <p class="note-date"><time datetime="2026-11-12">12/11/2026</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Enunciado</h3><p>Devuelve a las personas mayores de 50 años, de mayor a menor edad.</p></section>
+          <section><h3>Pasos</h3><p>Filtré por edad con WHERE y ordené el resultado con ORDER BY.</p></section>
+          <section><h3>Herramientas</h3><p>SQL</p></section>
+          <section class="note-code"><h3>Código <span>sql</span></h3><pre tabindex="0"><code>SELECT *
+FROM people
+WHERE age &gt; 50
+ORDER BY age DESC;</code></pre></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/Codewars/blob/main/sql_simple_where_order_by.sql">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/Codewars/commit/5687763780370506221f3b316ef1abb976a4f594">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-proftpd-cve-2015-3306" aria-labelledby="nota-proftpd-cve-2015-3306">
+        <a class="note-back" href="#reto-proftpd-cve-2015-3306">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Servicios de red · Laboratorio</p>
+          <h2 id="nota-proftpd-cve-2015-3306" tabindex="-1">ProFTPD CVE-2015-3306</h2>
+          <p class="note-date"><time datetime="2025-09-20">20/09/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Las notas identifican una versión de ProFTPD asociada a CVE-2015-3306. La revisión del riesgo se centra en el módulo afectado y los permisos de escritura del servicio.</p></section>
+          <section><h3>Herramientas</h3><p>ProFTPD, registros y configuración del servicio</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/ProFTPD_CVE-2015-3306.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/d7c727e4e45435d2633edcd8608c8e7c7ef8eaa9">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-telnet-recon" aria-labelledby="nota-telnet-recon">
+        <a class="note-back" href="#reto-telnet-recon">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Servicios de red · Laboratorio</p>
+          <h2 id="nota-telnet-recon" tabindex="-1">Telnet Recon</h2>
+          <p class="note-date"><time datetime="2025-08-23">23/08/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>El informe inventaría Telnet y los servicios visibles en el laboratorio. La conclusión recoge los riesgos del tráfico en claro y la alternativa de usar SSH.</p></section>
+          <section><h3>Herramientas</h3><p>Telnet, Linux</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/Telnet_Recon.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/1b17898aa92fbf6c7be4f4932e98e36fe9cc00ad">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-gandalf-ctf-ai" aria-labelledby="nota-gandalf-ctf-ai">
+        <a class="note-back" href="#reto-gandalf-ctf-ai">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Seguridad de IA · Lakera</p>
+          <h2 id="nota-gandalf-ctf-ai" tabindex="-1">Gandalf CTF AI</h2>
+          <p class="note-date"><time datetime="2025-09-19">19/09/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>La práctica pone a prueba cómo protege Gandalf un secreto en niveles sucesivos. La observación es que las reglas de conversación necesitan controles externos para proteger datos sensibles.</p></section>
+          <section><h3>Herramientas</h3><p>Lakera Gandalf, navegador</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/Gandalf_CTF_AI.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/b7bdd7c9b0c387dc6fb0f034d2f3a5257a294ca2">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-wifichallenge-lab-2025" aria-labelledby="nota-wifichallenge-lab-2025">
+        <a class="note-back" href="#reto-wifichallenge-lab-2025">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Wi-Fi · WiFiChallenge Lab</p>
+          <h2 id="nota-wifichallenge-lab-2025" tabindex="-1">WiFiChallenge Lab 2025</h2>
+          <p class="note-date"><time datetime="2025-08-25">25/08/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>Las notas recogen ejercicios para identificar canales, puntos de acceso y clientes de una red Wi-Fi de laboratorio. La lectura de capturas permite contrastar cada observación.</p></section>
+          <section><h3>Herramientas</h3><p>WiFiChallenge Lab, suite Aircrack-ng</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/PentestingCTF.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/de8234218c5e3aa3828351ed48060c7e4ead14a5">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-glass-sentinel" aria-labelledby="nota-glass-sentinel">
+        <a class="note-back" href="#reto-glass-sentinel">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Threat Hunting · Laboratorio</p>
+          <h2 id="nota-glass-sentinel" tabindex="-1">Glass Sentinel</h2>
+          <p class="note-date"><time datetime="2026-11-07">07/11/2026</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>La regla busca exportaciones grandes que carecen de aprobación y las cruza con la actividad de autenticación anterior. El laboratorio verifica la lógica con eventos sintéticos en CSV.</p></section>
+          <section><h3>Herramientas</h3><p>Python, CSV</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL/commit/e8f3af22faa40bc9aa4bc7fd3c0c8f159fe43939">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-ens-blackout" aria-labelledby="nota-ens-blackout">
+        <a class="note-back" href="#reto-ens-blackout">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Simulación · Simulación formativa</p>
+          <h2 id="nota-ens-blackout" tabindex="-1">ENS Blackout</h2>
+          <p class="note-date"><time datetime="2026-06-14">14/06/2026</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>El simulador recorre una auditoría con escenarios ficticios. El ejercicio consiste en revisar controles, justificar decisiones y consultar el resultado del análisis de riesgos.</p></section>
+          <section><h3>Herramientas</h3><p>HTML, CSS y JavaScript</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/ENS_Blackout">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/ENS_Blackout/commit/972198fdf47f90dc551f2180b19371fdcfbb8fcd">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-no-country-septiembre-2025" aria-labelledby="nota-no-country-septiembre-2025">
+        <a class="note-back" href="#reto-no-country-septiembre-2025">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Simulación · No Country</p>
+          <h2 id="nota-no-country-septiembre-2025" tabindex="-1">No Country · Septiembre 2025</h2>
+          <p class="note-date"><time datetime="2025-09-29">29/09/2025</time> al <time datetime="2025-11-03">03/11/2025</time> <span>Periodo del evento</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>El informe de cinco semanas recoge planificación, trabajo por sprints y presentación. Incluye objetivos, competencias, herramientas y resultados.</p></section>
+          <section><h3>Herramientas</h3><p>Agile y Scrum</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/NoCountrySim_Sep25.md">Ver fuente original</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-command-challenge" aria-labelledby="nota-command-challenge">
+        <a class="note-back" href="#reto-command-challenge">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Otros · Laboratorio</p>
+          <h2 id="nota-command-challenge" tabindex="-1">Command Challenge</h2>
+          <p class="note-date"><time datetime="2026-09-01">01/09/2026</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Enunciado</h3><p>Imprime un mensaje, muestra el directorio de trabajo, lista archivos y consulta un registro local.</p></section>
+          <section><h3>Pasos</h3><p>Usé un comando por pregunta. Para las cinco últimas líneas del registro, ejecuté tail con un límite de cinco.</p></section>
+          <section><h3>Herramientas</h3><p>Terminal Linux</p></section>
+          <section class="note-code"><h3>Código <span>bash</span></h3><pre tabindex="0"><code>echo &quot;hello world&quot;
+pwd
+ls -1
+cat access.log
+tail -n 5 access.log</code></pre></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/Command_Challenge.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/7293c702fec5983627925552b13966d669da0c7f">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-it-challenge-kahoot-2025" aria-labelledby="nota-it-challenge-kahoot-2025">
+        <a class="note-back" href="#reto-it-challenge-kahoot-2025">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Otros · Kahoot</p>
+          <h2 id="nota-it-challenge-kahoot-2025" tabindex="-1">IT Challenge · Kahoot 2025</h2>
+          <p class="note-date"><time datetime="2025-11-28">28/11/2025</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Evidencia</h3><p>La entrada conserva una imagen de la actividad. La ficha original aporta esa evidencia.</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/CTF/blob/main/ITChallengeKahoot2025.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/CTF/commit/529666f80dc8d32c9d0d334eb89a770bdd8fa2da">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-respuesta-a-incidentes-y-forense" aria-labelledby="nota-respuesta-a-incidentes-y-forense">
+        <a class="note-back" href="#reto-respuesta-a-incidentes-y-forense">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">DFIR · 8200 Cyber Bootcamp</p>
+          <h2 id="nota-respuesta-a-incidentes-y-forense" tabindex="-1">Respuesta a incidentes y forense</h2>
+          <p class="note-date"><time datetime="2026-09-03">03/09/2026</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>La guía propone asegurar la evidencia, examinar artefactos de memoria y ordenar los eventos para redactar el informe.</p></section>
+          <section><h3>Herramientas</h3><p>Volatility, utilidades forenses</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/8200Bootcamp/blob/main/02-incident-resp-forensics/README.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/8200Bootcamp/commit/649c4991de322861ff42e4a8c05b77720552ccd3">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-deteccion-en-secops" aria-labelledby="nota-deteccion-en-secops">
+        <a class="note-back" href="#reto-deteccion-en-secops">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Detección · 8200 Cyber Bootcamp</p>
+          <h2 id="nota-deteccion-en-secops" tabindex="-1">Detección en SecOps</h2>
+          <p class="note-date"><time datetime="2026-09-03">03/09/2026</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>La guía trabaja la lectura de eventos, las reglas de detección, su prueba con datos de ejemplo y la revisión de alertas.</p></section>
+          <section><h3>Herramientas</h3><p>Sigma, Splunk, MITRE ATT&amp;CK</p></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/8200Bootcamp/blob/main/03-secops-detect/README.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/8200Bootcamp/commit/17b2714e7adc7b6f51c752b850af8749676373f1">Ver fecha en GitHub</a>
+        </footer>
+      </article>
+      <article class="note" id="ficha-criptografia-aplicada" aria-labelledby="nota-criptografia-aplicada">
+        <a class="note-back" href="#reto-criptografia-aplicada">Volver al catálogo</a>
+        <header class="note-header">
+          <p class="kicker">Criptografía · 8200 Cyber Bootcamp</p>
+          <h2 id="nota-criptografia-aplicada" tabindex="-1">Criptografía aplicada</h2>
+          <p class="note-date"><time datetime="2026-09-03">03/09/2026</time> <span>Primera publicación en GitHub</span></p>
+        </header>
+        <div class="note-body">
+          <section><h3>Pasos</h3><p>El laboratorio contrasta cifrado autenticado, cifrados clásicos y detección del patrón ECB. Las pruebas permiten comprobar el comportamiento de cada parte.</p></section>
+          <section><h3>Herramientas</h3><p>Python, AES-GCM</p></section>
+          <section class="note-code"><h3>Código <span>bash</span></h3><pre tabindex="0"><code>pytest test_crypto.py::test_aes_gcm_roundtrip</code></pre></section>
+        </div>
+        <footer class="note-footer">
+          <a href="https://github.com/tzayadet/8200Bootcamp/blob/main/02-cryptography/README.md">Ver fuente original</a>
+          <a href="https://github.com/tzayadet/8200Bootcamp/commit/b16ef71d537d809801d0106c210c31d75ab93542">Ver fecha en GitHub</a>
+        </footer>
+      </article>
     </section>
     <section class="teams wrap" id="equipos" aria-labelledby="teams-title">
       <h2 id="teams-title">Equipos</h2>
@@ -624,6 +1266,13 @@
     document.querySelector("#herramientas").hidden = false;
     document.querySelector("#filtros").hidden = false;
     filter();
+    function focusNote() {
+      if (!location.hash.startsWith("#ficha-")) return;
+      const note = document.getElementById(location.hash.slice(1));
+      note?.querySelector("h2")?.focus({preventScroll:true});
+    }
+    window.addEventListener("hashchange", focusNote);
+    focusNote();
   </script>
 </body>
 </html>

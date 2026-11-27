@@ -16,46 +16,48 @@
 
 ## Índice
 
-| Reto o práctica | Área | Plataforma o contexto | Equipo | Documentación |
-| --- | --- | --- | --- | --- |
-| D · First Dig | Welcome | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](261127%20RedRNoviembre.md#d--10-puntos) |
-| GD · Grave Digger | Reverse | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](261127%20RedRNoviembre.md#gd--reverse--100-puntos) |
-| hu.man? · only human??! | DFIR | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](261127%20RedRNoviembre.md#human--dfir--100-puntos) |
-| Ouija | Misc | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](#equipo-arachne) |
-| Grave automaton | Misc | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](#equipo-arachne) |
-| Tombstone typeface | Misc | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](#equipo-arachne) |
-| The Only Guests | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](#equipo-arachne) |
-| Ten Years Is Long Enough | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](#equipo-arachne) |
-| Russian zombi | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](#equipo-arachne) |
-| Ashes in the Water | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](#equipo-arachne) |
-| Bandit | Linux | OverTheWire | — | [Ver](Bandit.md) |
-| Captain Linux | Linux | Hackviser | — | [Ver](CaptainLinux.md) |
-| Empire Breakout | Linux | VulnHub | — | [Ver](EmpireBreakout.md) |
-| The Planets · Earth | Linux | VulnHub | — | [Ver](ThePlanetsEarth.md) |
-| Escalada en el Servidor | Linux | Umbral CTF | — | [Ver](EscaladaEnServidor.md) |
-| Windows RDC | Windows | Hackviser | — | [Ver](Windows_RDC.md) |
-| Windows PowerShell | Windows | Hackviser | — | [Ver](Windows_Powershell.md) |
-| EdgeCache | Web | Six Hack Academy | — | [Ver](EdgeCache.md) |
-| Boolean-based SQL Injection | Web | Laboratorio | — | [Ver](BooleanSQL_Injection.md) |
-| MySQL Query Gate | Web | Hackviser | — | [Ver](MySQL%20Query%20Gate.md) |
-| Query Gate | Web | Laboratorio | — | [Ver](Query_Gate.md) |
-| Secure Command | Web | Laboratorio | — | [Ver](Secure_Command.md) |
-| SQL Basics | SQL | Práctica de consultas | — | [Ver](https://github.com/tzayadet/SQL-Basics) |
-| SQL Police Department | SQL | SQL Police Department | — | [Ver](https://github.com/tzayadet/SQL-Police-Department) |
-| Lost at SQL | SQL | Lost at SQL | — | [Ver](https://github.com/tzayadet/SQL-Lost-at-SQL) |
-| SQL · Simple WHERE and ORDER BY | SQL | Codewars | — | [Ver](https://github.com/tzayadet/Codewars/blob/main/sql_simple_where_order_by.sql) |
-| ProFTPD CVE-2015-3306 | Servicios de red | Laboratorio | — | [Ver](ProFTPD_CVE-2015-3306.md) |
-| Telnet Recon | Servicios de red | Laboratorio | — | [Ver](Telnet_Recon.md) |
-| Gandalf CTF AI | Seguridad de IA | Lakera | — | [Ver](Gandalf_CTF_AI.md) |
-| WiFiChallenge Lab 2025 | Wi-Fi | WiFiChallenge Lab | — | [Ver](PentestingCTF.md) |
-| Glass Sentinel | Threat Hunting | Laboratorio | — | [Ver](https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL) |
-| ENS Blackout | Simulación | Simulación formativa | — | [Ver](https://github.com/tzayadet/ENS_Blackout) |
-| No Country · Septiembre 2025 | Simulación | No Country | — | [Ver](NoCountrySim_Sep25.md) |
-| Command Challenge | Otros | Laboratorio | — | [Ver](Command_Challenge.md) |
-| IT Challenge · Kahoot 2025 | Otros | Kahoot | — | [Ver](ITChallengeKahoot2025.md) |
-| Respuesta a incidentes y forense | DFIR | 8200 Cyber Bootcamp | — | [Ver](https://github.com/tzayadet/8200Bootcamp/blob/main/02-incident-resp-forensics/README.md) |
-| Detección en SecOps | Detección | 8200 Cyber Bootcamp | — | [Ver](https://github.com/tzayadet/8200Bootcamp/blob/main/03-secops-detect/README.md) |
-| Criptografía aplicada | Criptografía | 8200 Cyber Bootcamp | — | [Ver](https://github.com/tzayadet/8200Bootcamp/blob/main/02-cryptography/README.md) |
+La fecha es la del reto o evento cuando consta. En las demás entradas figura la primera publicación localizada en GitHub. Cada ficha indica de dónde sale su fecha.
+
+| Reto o práctica | Fecha | Área | Plataforma o contexto | Equipo | Documentación |
+| --- | --- | --- | --- | --- | --- |
+| D · First Dig | 27/11/2026 | Welcome | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](https://tzayadet.github.io/CTF/#ficha-d-first-dig) |
+| GD · Grave Digger | 27/11/2026 | Reverse | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](https://tzayadet.github.io/CTF/#ficha-gd-grave-digger) |
+| hu.man? · only human??! | 27/11/2026 | DFIR | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](https://tzayadet.github.io/CTF/#ficha-hu-man-only-human) |
+| Ouija | 27/11/2026 | Misc | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](https://tzayadet.github.io/CTF/#ficha-ouija) |
+| Grave automaton | 27/11/2026 | Misc | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](https://tzayadet.github.io/CTF/#ficha-grave-automaton) |
+| Tombstone typeface | 27/11/2026 | Misc | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](https://tzayadet.github.io/CTF/#ficha-tombstone-typeface) |
+| The Only Guests | 27/11/2026 | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](https://tzayadet.github.io/CTF/#ficha-the-only-guests) |
+| Ten Years Is Long Enough | 27/11/2026 | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](https://tzayadet.github.io/CTF/#ficha-ten-years-is-long-enough) |
+| Russian zombi | 27/11/2026 | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](https://tzayadet.github.io/CTF/#ficha-russian-zombi) |
+| Ashes in the Water | 27/11/2026 | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver](https://tzayadet.github.io/CTF/#ficha-ashes-in-the-water) |
+| Bandit | 20/08/2025 | Linux | OverTheWire | — | [Ver](https://tzayadet.github.io/CTF/#ficha-bandit) |
+| Captain Linux | 22/08/2025 | Linux | Hackviser | — | [Ver](https://tzayadet.github.io/CTF/#ficha-captain-linux) |
+| Empire Breakout | 09/08/2025 | Linux | VulnHub | — | [Ver](https://tzayadet.github.io/CTF/#ficha-empire-breakout) |
+| The Planets · Earth | 12/11/2026 | Linux | VulnHub | — | [Ver](https://tzayadet.github.io/CTF/#ficha-the-planets-earth) |
+| Escalada en el Servidor | 26/11/2026 | Linux | Umbral CTF | — | [Ver](https://tzayadet.github.io/CTF/#ficha-escalada-en-el-servidor) |
+| Windows RDC | 23/08/2025 | Windows | Hackviser | — | [Ver](https://tzayadet.github.io/CTF/#ficha-windows-rdc) |
+| Windows PowerShell | 23/08/2025 | Windows | Hackviser | — | [Ver](https://tzayadet.github.io/CTF/#ficha-windows-powershell) |
+| EdgeCache | 08/07/2026 | Web | Six Hack Academy | — | [Ver](https://tzayadet.github.io/CTF/#ficha-edgecache) |
+| Boolean-based SQL Injection | 23/08/2025 | Web | Laboratorio | — | [Ver](https://tzayadet.github.io/CTF/#ficha-boolean-based-sql-injection) |
+| MySQL Query Gate | 20/09/2025 | Web | Hackviser | — | [Ver](https://tzayadet.github.io/CTF/#ficha-mysql-query-gate) |
+| Query Gate | 23/08/2025 | Web | Laboratorio | — | [Ver](https://tzayadet.github.io/CTF/#ficha-query-gate) |
+| Secure Command | 23/08/2025 | Web | Laboratorio | — | [Ver](https://tzayadet.github.io/CTF/#ficha-secure-command) |
+| SQL Basics | 23/10/2024 | SQL | Práctica de consultas | — | [Ver](https://tzayadet.github.io/CTF/#ficha-sql-basics) |
+| SQL Police Department | 02/07/2024 | SQL | SQL Police Department | — | [Ver](https://tzayadet.github.io/CTF/#ficha-sql-police-department) |
+| Lost at SQL | 02/07/2024 | SQL | Lost at SQL | — | [Ver](https://tzayadet.github.io/CTF/#ficha-lost-at-sql) |
+| SQL · Simple WHERE and ORDER BY | 12/11/2026 | SQL | Codewars | — | [Ver](https://tzayadet.github.io/CTF/#ficha-sql-simple-where-and-order-by) |
+| ProFTPD CVE-2015-3306 | 20/09/2025 | Servicios de red | Laboratorio | — | [Ver](https://tzayadet.github.io/CTF/#ficha-proftpd-cve-2015-3306) |
+| Telnet Recon | 23/08/2025 | Servicios de red | Laboratorio | — | [Ver](https://tzayadet.github.io/CTF/#ficha-telnet-recon) |
+| Gandalf CTF AI | 19/09/2025 | Seguridad de IA | Lakera | — | [Ver](https://tzayadet.github.io/CTF/#ficha-gandalf-ctf-ai) |
+| WiFiChallenge Lab 2025 | 25/08/2025 | Wi-Fi | WiFiChallenge Lab | — | [Ver](https://tzayadet.github.io/CTF/#ficha-wifichallenge-lab-2025) |
+| Glass Sentinel | 07/11/2026 | Threat Hunting | Laboratorio | — | [Ver](https://tzayadet.github.io/CTF/#ficha-glass-sentinel) |
+| ENS Blackout | 14/06/2026 | Simulación | Simulación formativa | — | [Ver](https://tzayadet.github.io/CTF/#ficha-ens-blackout) |
+| No Country · Septiembre 2025 | 29/09/2025–03/11/2025 | Simulación | No Country | — | [Ver](https://tzayadet.github.io/CTF/#ficha-no-country-septiembre-2025) |
+| Command Challenge | 01/09/2026 | Otros | Laboratorio | — | [Ver](https://tzayadet.github.io/CTF/#ficha-command-challenge) |
+| IT Challenge · Kahoot 2025 | 28/11/2025 | Otros | Kahoot | — | [Ver](https://tzayadet.github.io/CTF/#ficha-it-challenge-kahoot-2025) |
+| Respuesta a incidentes y forense | 03/09/2026 | DFIR | 8200 Cyber Bootcamp | — | [Ver](https://tzayadet.github.io/CTF/#ficha-respuesta-a-incidentes-y-forense) |
+| Detección en SecOps | 03/09/2026 | Detección | 8200 Cyber Bootcamp | — | [Ver](https://tzayadet.github.io/CTF/#ficha-deteccion-en-secops) |
+| Criptografía aplicada | 03/09/2026 | Criptografía | 8200 Cyber Bootcamp | — | [Ver](https://tzayadet.github.io/CTF/#ficha-criptografia-aplicada) |
 
 ---
 
