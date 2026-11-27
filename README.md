@@ -16,20 +16,20 @@
 
 ## Índice
 
-Los enlaces abren el write-up, las notas, las soluciones o la clasificación de equipo según la documentación disponible.
+Los enlaces abren el write-up, las notas, las soluciones o la captura de la clasificación según la documentación disponible.
 
 | Reto o práctica | Área | Plataforma o contexto | Equipo | Documentación |
 | --- | --- | --- | --- | --- |
 | D · First Dig | Welcome | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Leer write-up](261127%20RedRNoviembre.md#d--10-puntos) |
 | GD · Grave Digger | Reverse | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Leer write-up](261127%20RedRNoviembre.md#gd--reverse--100-puntos) |
 | hu.man? · only human??! | DFIR | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Leer write-up](261127%20RedRNoviembre.md#human--dfir--100-puntos) |
-| Ouija | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
-| Grave automaton | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
-| Tombstone typeface | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
-| The Only Guests | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
-| Ten Years Is Long Enough | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
-| Russian zombi | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
-| Ashes in the Water | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
+| Ouija | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| Grave automaton | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| Tombstone typeface | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| The Only Guests | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| Ten Years Is Long Enough | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| Russian zombi | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| Ashes in the Water | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
 | Bandit | Linux | OverTheWire | — | [Leer notas](Bandit.md) |
 | Captain Linux | Linux | Hackviser | — | [Leer notas](CaptainLinux.md) |
 | Empire Breakout | Linux | VulnHub | — | [Leer notas](EmpireBreakout.md) |
@@ -65,7 +65,7 @@ Los enlaces abren el write-up, las notas, las soluciones o la clasificación de 
 
 ### Arachne · RedR
 
-Equipo de Tzayadet en la clasificación de RedReaper del 27 de noviembre de 2026. [Ver clasificación de Arachne.](https://qualification.redx.site/teams/216)
+Equipo de Tzayadet en la clasificación de RedReaper del 27 de noviembre de 2026.
 
 <details>
 <summary>Ver captura de la clasificación de RedR</summary>
