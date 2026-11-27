@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Retos CTF y laboratorios de Tzayadet. Explora write-ups de análisis forense, reversing, Linux, Windows y seguridad web.">
+  <meta name="description" content="Retos CTF y laboratorios de Tzayadet. Explora write-ups de análisis forense, reversing, Linux, Windows, seguridad web y SQL.">
   <meta name="theme-color" content="#10130f">
   <title>CTF Write-ups &amp; Security Labs · Tzayadet</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310130f'/%3E%3Cpath d='M7 9l7 7-7 7m10 0h8' fill='none' stroke='%23d2fc76' stroke-width='2'/%3E%3C/svg%3E">
@@ -116,7 +116,7 @@
         <div class="hero-copy">
           <p class="eyebrow">CTF / Security Labs</p>
           <h1 id="titulo">CTF <span>Write-ups</span></h1>
-          <p class="intro">Mis notas de retos CTF y laboratorios de seguridad. Qué observé, qué pruebas hice y qué aprendí de cada reto.</p>
+          <p class="intro">Mis notas de retos CTF, laboratorios de seguridad y ejercicios de SQL. Qué observé, qué pruebas hice y qué aprendí de cada reto.</p>
           <a class="cta" href="#indice">Explorar el índice <span aria-hidden="true">↓</span></a>
         </div>
       </div>
@@ -124,21 +124,23 @@
     <section class="catalog wrap" id="indice" aria-labelledby="titulo-indice" tabindex="-1">
       <div class="catalog-head">
         <h2 id="titulo-indice">Índice de retos y laboratorios</h2>
-        <p class="count" id="resultados" role="status">22 entradas</p>
+        <p class="count" id="resultados" role="status">28 entradas</p>
       </div>
       <div class="filters" id="filtros" hidden>
         <label>Buscar
-          <input id="buscar" type="search" placeholder="Ej. RedR, audio, Linux" autocomplete="off" aria-controls="entradas">
+          <input id="buscar" type="search" placeholder="Ej. RedR, SQL, Linux" autocomplete="off" aria-controls="entradas">
         </label>
         <label>Categoría
           <select id="categoria" aria-controls="entradas">
             <option value="">Todas las categorías</option>
-              <option value="redr">RedR / Welcome</option>
+              <option value="redr">Welcome</option>
               <option value="reverse">Reverse</option>
               <option value="dfir">DFIR</option>
               <option value="linux">Linux</option>
               <option value="windows">Windows</option>
               <option value="web">Web</option>
+              <option value="sql">SQL</option>
+              <option value="hunting">Threat Hunting</option>
               <option value="red">Servicios de red</option>
               <option value="ia">Seguridad de IA</option>
               <option value="wifi">Wi-Fi</option>
@@ -149,14 +151,19 @@
         <label>Plataforma o contexto
           <select id="plataforma" aria-controls="entradas">
             <option value="">Todas las plataformas</option>
+            <option>Codewars</option>
             <option>Hackviser</option>
             <option>Kahoot</option>
             <option>Laboratorio</option>
             <option>Lakera</option>
+            <option>Lost at SQL</option>
             <option>No Country</option>
             <option>OverTheWire</option>
+            <option>Práctica de consultas</option>
             <option>RedR</option>
+            <option>Simulación formativa</option>
             <option>Six Hack Academy</option>
+            <option>SQL Police Department</option>
             <option>VulnHub</option>
             <option>WiFiChallenge Lab</option>
           </select>
@@ -165,7 +172,7 @@
       <ul class="entries" id="entradas">
         <li class="entry" data-category="redr" data-platform="RedR">
           <article>
-            <div class="entry-meta"><span>RedR / Welcome</span><span>RedR · 10 pts</span></div>
+            <div class="entry-meta"><span>Welcome</span><span>RedR · 10 pts</span></div>
             <h3>D</h3>
             <p>Reto de bienvenida de la clasificación.</p>
             <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#d--10-puntos" aria-label="Leer D en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
@@ -283,6 +290,38 @@
             <a href="https://github.com/tzayadet/CTF/blob/main/Secure_Command.md" aria-label="Leer Secure Command en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
           </article>
         </li>
+        <li class="entry" data-category="sql" data-platform="Práctica de consultas">
+          <article>
+            <div class="entry-meta"><span>SQL</span><span>Práctica de consultas</span></div>
+            <h3>SQL Basics</h3>
+            <p>Apuntes y ejercicios de consultas, filtros, ordenación y agregaciones.</p>
+            <a href="https://github.com/tzayadet/SQL-Basics" aria-label="Ver ejercicios de SQL Basics en GitHub">Ver ejercicios <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="sql" data-platform="SQL Police Department">
+          <article>
+            <div class="entry-meta"><span>SQL</span><span>SQL Police Department</span></div>
+            <h3>SQL Police Department</h3>
+            <p>Diez ejercicios de consultas sobre una base de datos policial ficticia.</p>
+            <a href="https://github.com/tzayadet/SQL-Police-Department" aria-label="Ver soluciones de SQL Police Department en GitHub">Ver soluciones <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="sql" data-platform="Lost at SQL">
+          <article>
+            <div class="entry-meta"><span>SQL</span><span>Lost at SQL</span></div>
+            <h3>Lost at SQL</h3>
+            <p>Ocho retos progresivos de SQL con una historia y una base de datos ficticia.</p>
+            <a href="https://github.com/tzayadet/SQL-Lost-at-SQL" aria-label="Ver soluciones de Lost at SQL en GitHub">Ver soluciones <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="sql" data-platform="Codewars">
+          <article>
+            <div class="entry-meta"><span>SQL</span><span>Codewars</span></div>
+            <h3>SQL · Simple WHERE and ORDER BY</h3>
+            <p>Solución al kata de filtrado y ordenación con WHERE y ORDER BY.</p>
+            <a href="https://github.com/tzayadet/Codewars/blob/main/sql_simple_where_order_by.sql" aria-label="Ver solución de SQL · Simple WHERE and ORDER BY en GitHub">Ver solución <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
         <li class="entry" data-category="red" data-platform="Laboratorio">
           <article>
             <div class="entry-meta"><span>Servicios de red</span><span>Laboratorio</span></div>
@@ -313,6 +352,22 @@
             <h3>WiFiChallenge Lab 2025</h3>
             <p>Prácticas de análisis y seguridad de redes inalámbricas.</p>
             <a href="https://github.com/tzayadet/CTF/blob/main/PentestingCTF.md" aria-label="Leer WiFiChallenge Lab 2025 en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="hunting" data-platform="Laboratorio">
+          <article>
+            <div class="entry-meta"><span>Threat Hunting</span><span>Laboratorio</span></div>
+            <h3>Glass Sentinel</h3>
+            <p>Ejercicio de detección que correlaciona fallos de autenticación y exportaciones de datos.</p>
+            <a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL" aria-label="Ver laboratorio de Glass Sentinel en GitHub">Ver laboratorio <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="simulacion" data-platform="Simulación formativa">
+          <article>
+            <div class="entry-meta"><span>Simulación</span><span>Simulación formativa</span></div>
+            <h3>ENS Blackout</h3>
+            <p>Simulador interactivo de auditoría y gestión de riesgos según el ENS.</p>
+            <a href="https://github.com/tzayadet/ENS_Blackout" aria-label="Ver simulador de ENS Blackout en GitHub">Ver simulador <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="simulacion" data-platform="No Country">
