@@ -16,7 +16,7 @@
 
 ## Índice
 
-La fecha es la del reto o evento cuando consta. En las demás entradas figura la primera publicación localizada en GitHub. Cada ficha indica de dónde sale su fecha.
+La columna Fecha recoge la del reto, el evento o el documento original.
 
 | Reto o práctica | Fecha | Área | Plataforma o contexto | Equipo | Documentación |
 | --- | --- | --- | --- | --- | --- |
