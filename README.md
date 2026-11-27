@@ -7,29 +7,27 @@
 <p align="center">Write-ups de competición, retos de SQL y laboratorios de seguridad de <a href="https://github.com/tzayadet">Tzayadet</a>.</p>
 
 <p align="center">
-  <a href="https://tzayadet.github.io/CTF/"><img alt="Abrir CTF Arena" src="https://img.shields.io/badge/Abrir-CTF%20Arena-C9FA58?style=for-the-badge&amp;labelColor=181426"></a>
-  <a href="#índice"><img alt="Ir al índice de retos" src="https://img.shields.io/badge/Cat%C3%A1logo-38%20entradas-BE9BFC?style=for-the-badge&amp;labelColor=181426"></a>
-  <a href="#arachne--redr"><img alt="Ver Arachne en RedR" src="https://img.shields.io/badge/RedR-Arachne-F3A971?style=for-the-badge&amp;labelColor=181426"></a>
+  <a href="https://tzayadet.github.io/CTF/"><img alt="Abrir CTF Arena" src="https://img.shields.io/badge/Portada-CTF%20Arena-CCFA59?style=for-the-badge&amp;labelColor=161322"></a>
+  <a href="#índice"><img alt="Ir al índice de retos" src="https://img.shields.io/badge/Cat%C3%A1logo-38%20entradas-BE9BFC?style=for-the-badge&amp;labelColor=161322"></a>
+  <a href="#equipo-arachne"><img alt="Equipo Arachne" src="https://img.shields.io/badge/Equipo-Arachne-F3A971?style=for-the-badge&amp;labelColor=161322"></a>
 </p>
 
 ---
 
 ## Índice
 
-Los enlaces abren el write-up, las notas, las soluciones o la captura de la clasificación según la documentación disponible.
-
 | Reto o práctica | Área | Plataforma o contexto | Equipo | Documentación |
 | --- | --- | --- | --- | --- |
-| D · First Dig | Welcome | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Leer write-up](261127%20RedRNoviembre.md#d--10-puntos) |
-| GD · Grave Digger | Reverse | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Leer write-up](261127%20RedRNoviembre.md#gd--reverse--100-puntos) |
-| hu.man? · only human??! | DFIR | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Leer write-up](261127%20RedRNoviembre.md#human--dfir--100-puntos) |
-| Ouija | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
-| Grave automaton | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
-| Tombstone typeface | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
-| The Only Guests | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
-| Ten Years Is Long Enough | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
-| Russian zombi | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
-| Ashes in the Water | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| D · First Dig | Welcome | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Leer write-up](261127%20RedRNoviembre.md#d--10-puntos) |
+| GD · Grave Digger | Reverse | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Leer write-up](261127%20RedRNoviembre.md#gd--reverse--100-puntos) |
+| hu.man? · only human??! | DFIR | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Leer write-up](261127%20RedRNoviembre.md#human--dfir--100-puntos) |
+| Ouija | Misc | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| Grave automaton | Misc | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| Tombstone typeface | Misc | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| The Only Guests | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| Ten Years Is Long Enough | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| Russian zombi | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
+| Ashes in the Water | OSINT | RedR · Noviembre 2026 | [Equipo Arachne](#equipo-arachne) | [Ver captura de RedR](docs/assets/redr-arachne.png) |
 | Bandit | Linux | OverTheWire | — | [Leer notas](Bandit.md) |
 | Captain Linux | Linux | Hackviser | — | [Leer notas](CaptainLinux.md) |
 | Empire Breakout | Linux | VulnHub | — | [Leer notas](EmpireBreakout.md) |
@@ -63,9 +61,11 @@ Los enlaces abren el write-up, las notas, las soluciones o la captura de la clas
 
 ## Equipos
 
-### Arachne · RedR
+### Equipo Arachne
 
-Equipo de Tzayadet en la clasificación de RedReaper del 27 de noviembre de 2026.
+**RedR · 27 de noviembre de 2026**
+
+Participación de Tzayadet en la clasificación de RedReaper.
 
 <details>
 <summary>Ver captura de la clasificación de RedR</summary>
