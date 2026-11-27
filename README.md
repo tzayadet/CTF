@@ -1,50 +1,76 @@
-# CTF Write-ups & Security Labs
+<p align="center">
+  <a href="https://tzayadet.github.io/CTF/"><img src="docs/assets/ctf-arena.png" alt="Bandera morada con un símbolo de terminal verde en una arena de competición." width="100%"></a>
+</p>
 
-Retos CTF, ejercicios de SQL, máquinas vulnerables y laboratorios de seguridad documentados por [Tzayadet](https://github.com/tzayadet). Los apuntes recogen el contexto, las pruebas y las observaciones de cada práctica.
+# CTF Arena · Tzayadet
 
-[Explorar la portada en GitHub Pages](https://tzayadet.github.io/CTF/) · [Ver el HTML](docs/index.html) · [Estado del despliegue](https://github.com/tzayadet/CTF/actions/workflows/pages.yml)
+Write-ups de competición, retos de SQL y laboratorios de seguridad documentados por [Tzayadet](https://github.com/tzayadet).
+
+[![Abrir CTF Arena](https://img.shields.io/badge/Abrir-CTF%20Arena-C9FA58?style=for-the-badge&labelColor=181426)](https://tzayadet.github.io/CTF/)
+[![Equipos](https://img.shields.io/badge/Ver-Equipos-C5A7FF?style=for-the-badge&labelColor=181426)](#equipos)
+
+[Ver código del HTML](docs/index.html) · [Abrir HTML sin instalación](https://raw.githubusercontent.com/tzayadet/CTF/main/docs/index.html)
 
 ## Índice
 
-28 entradas entre retos CTF, laboratorios y ejercicios.
+38 entradas entre retos de competición, laboratorios y colecciones de ejercicios. Los retos de equipo enlazan a la clasificación cuando esa es la documentación disponible.
 
-| Área | Reto o práctica | Plataforma o contexto | Puntos | Documentación |
-| --- | --- | --- | ---: | --- |
-| Welcome | D | RedR · Noviembre 2026 | 10 | [Leer write-up](261127%20RedRNoviembre.md#d--10-puntos) |
-| Reverse | GD | RedR · Noviembre 2026 | 100 | [Leer write-up](261127%20RedRNoviembre.md#gd--reverse--100-puntos) |
-| DFIR | hu.man? | RedR · Noviembre 2026 | 100 | [Leer write-up](261127%20RedRNoviembre.md#human--dfir--100-puntos) |
-| Linux | Bandit | OverTheWire | — | [Leer notas](Bandit.md) |
-| Linux | Captain Linux | Hackviser | — | [Leer notas](CaptainLinux.md) |
-| Linux | Empire Breakout | VulnHub | — | [Leer notas](EmpireBreakout.md) |
-| Linux | The Planets · Earth | VulnHub | — | [Leer notas](ThePlanetsEarth.md) |
-| Linux | Escalada en el Servidor | Laboratorio | — | [Leer notas](EscaladaEnServidor.md) |
-| Windows | Windows RDC | Hackviser | — | [Leer notas](Windows_RDC.md) |
-| Windows | Windows PowerShell | Hackviser | — | [Leer notas](Windows_Powershell.md) |
-| Web | EdgeCache | Six Hack Academy | — | [Leer notas](EdgeCache.md) |
-| Web | Boolean-based SQL Injection | Laboratorio | — | [Leer notas](BooleanSQL_Injection.md) |
-| Web | MySQL Query Gate | Hackviser | — | [Leer notas](MySQL%20Query%20Gate.md) |
-| Web | Query Gate | Laboratorio | — | [Leer notas](Query_Gate.md) |
-| Web | Secure Command | Laboratorio | — | [Leer notas](Secure_Command.md) |
-| SQL | SQL Basics | Práctica de consultas | — | [Ver ejercicios](https://github.com/tzayadet/SQL-Basics) |
-| SQL | SQL Police Department | SQL Police Department | — | [Ver soluciones](https://github.com/tzayadet/SQL-Police-Department) |
-| SQL | Lost at SQL | Lost at SQL | — | [Ver soluciones](https://github.com/tzayadet/SQL-Lost-at-SQL) |
-| SQL | SQL · Simple WHERE and ORDER BY | Codewars | — | [Ver solución](https://github.com/tzayadet/Codewars/blob/main/sql_simple_where_order_by.sql) |
-| Servicios de red | ProFTPD CVE-2015-3306 | Laboratorio | — | [Leer notas](ProFTPD_CVE-2015-3306.md) |
-| Servicios de red | Telnet Recon | Laboratorio | — | [Leer notas](Telnet_Recon.md) |
-| Seguridad de IA | Gandalf CTF AI | Lakera | — | [Leer notas](Gandalf_CTF_AI.md) |
-| Wi-Fi | WiFiChallenge Lab 2025 | WiFiChallenge Lab | — | [Leer notas](PentestingCTF.md) |
-| Threat Hunting | Glass Sentinel | Laboratorio | — | [Ver laboratorio](https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL) |
-| Simulación | ENS Blackout | Simulación formativa | — | [Ver simulador](https://github.com/tzayadet/ENS_Blackout) |
-| Simulación | No Country · Septiembre 2025 | No Country | — | [Leer notas](NoCountrySim_Sep25.md) |
-| Otros | Command Challenge | Laboratorio | — | [Leer notas](Command_Challenge.md) |
-| Otros | IT Challenge · Kahoot 2025 | Kahoot | — | [Leer notas](ITChallengeKahoot2025.md) |
+| Reto o práctica | Área | Plataforma o contexto | Equipo | Documentación |
+| --- | --- | --- | --- | --- |
+| D · First Dig | Welcome | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Leer write-up](261127%20RedRNoviembre.md#d--10-puntos) |
+| GD · Grave Digger | Reverse | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Leer write-up](261127%20RedRNoviembre.md#gd--reverse--100-puntos) |
+| hu.man? · only human??! | DFIR | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Leer write-up](261127%20RedRNoviembre.md#human--dfir--100-puntos) |
+| Ouija | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
+| Grave automaton | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
+| Tombstone typeface | Misc | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
+| The Only Guests | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
+| Ten Years Is Long Enough | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
+| Russian zombi | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
+| Ashes in the Water | OSINT | RedR · Noviembre 2026 | [Arachne](#arachne--redr) | [Ver clasificación](https://qualification.redx.site/teams/216) |
+| Bandit | Linux | OverTheWire | — | [Leer notas](Bandit.md) |
+| Captain Linux | Linux | Hackviser | — | [Leer notas](CaptainLinux.md) |
+| Empire Breakout | Linux | VulnHub | — | [Leer notas](EmpireBreakout.md) |
+| The Planets · Earth | Linux | VulnHub | — | [Leer notas](ThePlanetsEarth.md) |
+| Escalada en el Servidor | Linux | Umbral CTF | — | [Leer notas](EscaladaEnServidor.md) |
+| Windows RDC | Windows | Hackviser | — | [Leer notas](Windows_RDC.md) |
+| Windows PowerShell | Windows | Hackviser | — | [Leer notas](Windows_Powershell.md) |
+| EdgeCache | Web | Six Hack Academy | — | [Leer notas](EdgeCache.md) |
+| Boolean-based SQL Injection | Web | Laboratorio | — | [Leer notas](BooleanSQL_Injection.md) |
+| MySQL Query Gate | Web | Hackviser | — | [Leer notas](MySQL%20Query%20Gate.md) |
+| Query Gate | Web | Laboratorio | — | [Leer notas](Query_Gate.md) |
+| Secure Command | Web | Laboratorio | — | [Leer notas](Secure_Command.md) |
+| SQL Basics | SQL | Práctica de consultas | — | [Leer notas](https://github.com/tzayadet/SQL-Basics) |
+| SQL Police Department | SQL | SQL Police Department | — | [Ver soluciones](https://github.com/tzayadet/SQL-Police-Department) |
+| Lost at SQL | SQL | Lost at SQL | — | [Ver soluciones](https://github.com/tzayadet/SQL-Lost-at-SQL) |
+| SQL · Simple WHERE and ORDER BY | SQL | Codewars | — | [Ver solución](https://github.com/tzayadet/Codewars/blob/main/sql_simple_where_order_by.sql) |
+| ProFTPD CVE-2015-3306 | Servicios de red | Laboratorio | — | [Leer notas](ProFTPD_CVE-2015-3306.md) |
+| Telnet Recon | Servicios de red | Laboratorio | — | [Leer notas](Telnet_Recon.md) |
+| Gandalf CTF AI | Seguridad de IA | Lakera | — | [Leer notas](Gandalf_CTF_AI.md) |
+| WiFiChallenge Lab 2025 | Wi-Fi | WiFiChallenge Lab | — | [Leer notas](PentestingCTF.md) |
+| Glass Sentinel | Threat Hunting | Laboratorio | — | [Ver laboratorio](https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL) |
+| ENS Blackout | Simulación | Simulación formativa | — | [Ver simulador](https://github.com/tzayadet/ENS_Blackout) |
+| No Country · Septiembre 2025 | Simulación | No Country | — | [Leer notas](NoCountrySim_Sep25.md) |
+| Command Challenge | Otros | Laboratorio | — | [Leer notas](Command_Challenge.md) |
+| IT Challenge · Kahoot 2025 | Otros | Kahoot | — | [Leer notas](ITChallengeKahoot2025.md) |
+| Respuesta a incidentes y forense | DFIR | 8200 Cyber Bootcamp | — | [Ver laboratorio](https://github.com/tzayadet/8200Bootcamp/blob/main/02-incident-resp-forensics/README.md) |
+| Detección en SecOps | Detección | 8200 Cyber Bootcamp | — | [Ver laboratorio](https://github.com/tzayadet/8200Bootcamp/blob/main/03-secops-detect/README.md) |
+| Criptografía aplicada | Criptografía | 8200 Cyber Bootcamp | — | [Ver laboratorio](https://github.com/tzayadet/8200Bootcamp/blob/main/02-cryptography/README.md) |
+
+## Equipos
+
+### Arachne · RedR
+
+Equipo de Tzayadet en la clasificación de RedReaper del 27 de noviembre de 2026. [Ver clasificación de Arachne.](https://qualification.redx.site/teams/216)
+
+<details>
+<summary>Ver captura de RedR</summary>
+<p><a href="docs/assets/redr-arachne.png"><img src="docs/assets/redr-arachne.png" alt="Captura de RedReaper con el equipo Arachne, sus integrantes y los retos resueltos en la clasificación." width="700"></a></p>
+</details>
 
 ## GitHub Pages
 
-La portada está en [`docs/index.html`](docs/index.html) y se puede abrir directamente en un navegador. El [workflow de Pages](.github/workflows/pages.yml) publica la carpeta `docs/` cuando el origen de publicación está configurado como **GitHub Actions** en **Settings → Pages**.
-
-Si añades un write-up, incluye su enlace en este índice y en la portada.
+El [workflow de Pages](.github/workflows/pages.yml) publica la carpeta `docs/`. Puedes descargar `docs/index.html` y abrirlo directamente en el navegador.
 
 ## Alcance y atribución
 
-Las prácticas se realizaron en retos CTF, máquinas vulnerables y laboratorios autorizados. Los retos, nombres y materiales de terceros pertenecen a sus autores y se rigen por las condiciones de cada plataforma.
+Las prácticas corresponden a CTF, máquinas vulnerables y laboratorios autorizados. Los retos y materiales de terceros pertenecen a sus autores y se rigen por las condiciones de cada plataforma.

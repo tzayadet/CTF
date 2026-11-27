@@ -2,455 +2,475 @@
 <html lang="es">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Retos CTF y laboratorios de Tzayadet. Explora write-ups de análisis forense, reversing, Linux, Windows, seguridad web y SQL.">
-  <meta name="theme-color" content="#10130f">
-  <title>CTF Write-ups &amp; Security Labs · Tzayadet</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310130f'/%3E%3Cpath d='M7 9l7 7-7 7m10 0h8' fill='none' stroke='%23d2fc76' stroke-width='2'/%3E%3C/svg%3E">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#100d19">
+  <meta name="description" content="Catálogo de CTF, prácticas SQL y laboratorios de seguridad de Tzayadet.">
+  <title>CTF Arena · Tzayadet</title>
   <style>
-    :root {
-      color-scheme: dark;
-      --bg: #10130f;
-      --panel: #171b15;
-      --line: #343c32;
-      --text: #f3f5eb;
-      --muted: #b6c0af;
-      --accent: #d2fc76;
-      --mono: "IBM Plex Mono", "Cascadia Code", Consolas, monospace;
-      --body: "Inter", "Segoe UI", system-ui, sans-serif;
-    }
-    * { box-sizing: border-box; }
-    [hidden] { display: none !important; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.55 var(--body); }
-    a { color: inherit; }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    .wrap { width: min(100% - 2 * clamp(1rem, 4vw, 3.5rem), 82rem); margin-inline: auto; }
-    .skip { position: absolute; z-index: 4; inset: .75rem auto auto .75rem; padding: .6rem 1rem; background: var(--accent); color: var(--bg); transform: translateY(-200%); }
-    .skip:focus { transform: translateY(0); }
-    .topbar { border-bottom: 1px solid var(--line); }
-    .topbar .wrap { min-height: 4.4rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-    .brand, .repo-link { font: 600 .82rem/1.3 var(--mono); text-decoration: none; }
-    .brand { display: flex; align-items: center; gap: .7rem; }
-    .mark { display: grid; place-items: center; width: 2rem; height: 2rem; border: 1px solid #6c893f; color: var(--accent); }
-    .repo-link { color: var(--muted); }
-    .repo-link:hover, footer a:hover { color: var(--accent); }
-    .hero { position: relative; overflow: hidden; isolation: isolate; border-bottom: 1px solid var(--line); }
-    .hero .wrap { padding-block: clamp(4rem, 8vw, 8rem); }
-    .hero-art {
-      position: absolute; z-index: -1; inset: 0 0 0 41%; overflow: hidden;
-      background: radial-gradient(ellipse at 70% 44%, #3b5428, transparent 66%),
-        repeating-linear-gradient(90deg, transparent 0 2.45rem, #badb8814 2.45rem 2.5rem),
-        repeating-linear-gradient(transparent 0 2.45rem, #badb8814 2.45rem 2.5rem);
-      mask-image: linear-gradient(90deg, transparent, #000 38%);
-    }
-    .radar {
-      position: absolute; width: clamp(23rem, 55vw, 55rem); aspect-ratio: 1; top: 47%; left: 55%;
-      transform: translate(-50%, -50%); border-radius: 50%;
-      background:
-        radial-gradient(circle at 63% 29%, #e0ffac 0 2px, #b9f46d6b 3px, transparent 9px),
-        radial-gradient(circle at 33% 56%, #d3ff80 0 2px, #a7e15450 3px, transparent 10px),
-        radial-gradient(circle at 73% 60%, #d3ff80 0 2px, #a7e15450 3px, transparent 11px),
-        repeating-radial-gradient(circle, transparent 0 8.7%, #b1e36a55 8.8% 9%, transparent 9.2% 11.7%),
-        conic-gradient(from 280deg, transparent 42%, #c0fb3e07 78%, #adfb5440 99.7%, #d6ff87ba 99.95%, transparent);
-      box-shadow: inset 0 0 5rem #9fcb5540;
-    }
-    .hero-copy { position: relative; max-width: 45rem; }
-    .eyebrow { margin: 0 0 1.15rem; color: var(--accent); font: 600 .78rem/1.5 var(--mono); letter-spacing: .15em; text-transform: uppercase; }
-    h1, h2, h3, p { margin-top: 0; }
-    h1 { max-width: 10ch; margin-bottom: 1.5rem; font-size: clamp(3.6rem, 10vw, 9rem); font-weight: 780; line-height: .88; letter-spacing: -.083em; }
-    h1 span { color: var(--accent); }
-    .intro { max-width: 35rem; margin-bottom: 1.8rem; color: var(--muted); font-size: clamp(1rem, 2vw, 1.2rem); }
-    .cta { display: inline-flex; align-items: center; gap: .95rem; padding: .72rem 1rem; border: 1px solid var(--accent); background: var(--accent); color: #181f0d; font-weight: 750; text-decoration: none; }
-    .cta:hover { background: #eaffb9; }
-    .catalog { padding-block: clamp(2.5rem, 6vw, 5rem); }
-    .catalog-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.35rem; }
-    h2 { margin-bottom: 0; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.05; letter-spacing: -.045em; }
-    .count { margin: 0; color: var(--accent); font: .78rem/1.45 var(--mono); text-align: right; }
-    .filters { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: .85rem; margin: 0 0 1.35rem; }
-    .filters label { display: grid; gap: .35rem; color: var(--muted); font: .78rem/1.4 var(--mono); }
-    .filters input, .filters select, .reset {
-      min-height: 2.95rem; width: 100%; min-width: 0; padding: .55rem .75rem;
-      border: 1px solid #566350; border-radius: .25rem; background: var(--panel);
-      color: var(--text); font: .95rem/1.3 var(--body);
-    }
-    .filters input::placeholder { color: #a7b29f; }
-    .entries { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr)); gap: .85rem; padding: 0; margin: 0; list-style: none; }
-    .entry article { display: flex; flex-direction: column; height: 100%; min-height: 13rem; padding: 1.15rem; border: 1px solid var(--line); border-radius: .28rem; background: var(--panel); }
-    .entry article:hover, .entry article:focus-within { border-color: #788c5a; }
-    .entry[data-platform="RedR"] article { background: linear-gradient(145deg, #252e1b, var(--panel) 66%); border-top-color: #789a4b; }
-    .entry-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem; margin-bottom: 1.15rem; color: var(--accent); font: .74rem/1.35 var(--mono); }
-    h3 { margin-bottom: .45rem; font-size: 1.23rem; line-height: 1.24; letter-spacing: -.02em; }
-    .entry p, .empty p { margin-bottom: 1.2rem; color: var(--muted); font-size: .9rem; }
-    .entry a { align-self: start; margin-top: auto; color: var(--text); font: 600 .8rem/1.35 var(--mono); text-underline-offset: .25em; }
-    .entry a:hover { color: var(--accent); }
-    .entry a span { color: var(--accent); }
-    .empty { padding: 1.25rem; border: 1px dashed #566350; }
-    .reset { width: auto; cursor: pointer; }
-    footer { border-top: 1px solid var(--line); }
-    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; padding-block: 1.45rem; color: var(--muted); font: .8rem/1.5 var(--mono); }
-    @media (max-width: 46rem) {
-      .hero-art { left: 33%; opacity: .52; }
-      .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .filters label:first-child { grid-column: 1 / -1; }
-    }
-    @media (max-width: 24rem) {
-      h1 { font-size: 3.1rem; }
-      .filters { grid-template-columns: 1fr; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    :root{color-scheme:dark;--ink:#100d19;--surface:#181426;--text:#f7f2ff;--muted:#c2b7d1;--line:#373047;--lime:#c9fa58;--violet:#c5a7ff;--mono:"Cascadia Code",Consolas,monospace}
+    *{box-sizing:border-box}
+    [hidden]{display:none!important}
+    html{scroll-behavior:smooth}
+    body{margin:0;color:var(--text);background:var(--ink);font:1rem/1.55 "Segoe UI",system-ui,sans-serif}
+    a{color:inherit}
+    a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--lime);outline-offset:4px}
+    .wrap{width:min(100% - 2.5rem,78rem);margin-inline:auto}
+    .skip{position:absolute;z-index:4;left:1rem;top:1rem;translate:0 -180%;color:var(--ink);background:var(--lime);padding:.5rem 1rem}
+    .skip:focus{translate:0}
+    .topbar{border-bottom:1px solid var(--line)}
+    .topbar .wrap,.nav{display:flex;align-items:center;gap:clamp(.65rem,2.4vw,2rem)}
+    .topbar .wrap{min-height:4.25rem;justify-content:space-between}
+    .brand,.nav a{font:700 .77rem/1.35 var(--mono);text-decoration:none}
+    .brand{display:flex;align-items:center;gap:.6rem}
+    .mark{padding:.36rem .45rem;border:1px solid currentColor;color:var(--lime)}
+    .nav a{color:var(--muted)}
+    .nav a:hover,footer a:hover{color:var(--lime)}
+    .hero{position:relative;isolation:isolate;overflow:hidden;background:#100a1c;border-bottom:3px solid var(--lime)}
+    .hero-art,.hero-fallback{position:absolute;inset:0;z-index:-2;width:100%;height:100%;object-fit:cover;object-position:75% center}
+    .hero-fallback{z-index:-3;background:radial-gradient(ellipse at 80% 43%,#51376f,transparent 65%),radial-gradient(circle at 80% 45%,#7c9243,transparent 22%),#100a1c}
+    .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#100819e8,transparent 72%)}
+    .hero .wrap{display:grid;align-content:center;min-height:clamp(28rem,43vw,39rem);padding-block:3rem}
+    .kicker{margin:0 0 .8rem;font:700 .8rem/1.4 var(--mono);color:var(--lime);letter-spacing:.14em;text-transform:uppercase}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-size:clamp(3.65rem,10vw,9.25rem);line-height:.9;letter-spacing:-.09em;margin-bottom:1.15rem}
+    h1 span{color:var(--lime)}
+    .intro{max-width:28rem;font-size:clamp(1rem,2vw,1.2rem);color:#e2d9ef;margin-bottom:1.5rem}
+    .cta{width:fit-content;background:var(--lime);color:#191b13;padding:.75rem 1rem;font-weight:780;text-decoration:none}
+    .cta:hover{background:#e7ffab}
+    .catalog{padding-block:clamp(2.5rem,5vw,4.5rem)}
+    .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+    h2{font-size:clamp(2rem,4vw,3.75rem);line-height:1.05;letter-spacing:-.055em;margin-bottom:1.1rem}
+    .status{color:var(--muted);font:.8rem/1.5 var(--mono);margin:0 0 1rem}
+    .controls{display:grid;grid-template-columns:minmax(12rem,1.5fr) 1fr 1fr auto;gap:.7rem;align-items:end;padding:1rem;border:1px solid var(--line);background:var(--surface);margin-bottom:1.05rem}
+    .controls label{display:grid;gap:.35rem;color:var(--muted);font:650 .76rem/1.45 var(--mono)}
+    .controls input,.controls select,.controls button{min-width:0;width:100%;height:2.8rem;padding:.5rem .65rem;border:1px solid #534963;border-radius:0;background:var(--ink);color:var(--text);font:inherit;font-size:.875rem}
+    .controls button{cursor:pointer;color:var(--lime);font-family:var(--mono)}
+    .controls button:hover{border-color:var(--lime)}
+    .entries{padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;list-style:none}
+    .entry{--category:#c5a7ff;min-width:0;display:flex;background:linear-gradient(145deg,#1e182d,#171323);border:1px solid var(--line);border-top:2px solid var(--category)}
+    .entry[data-category="sql"],.entry[data-category="crypto"]{--category:#e8beff}
+    .entry[data-category="dfir"],.entry[data-category="hunting"],.entry[data-category="osint"]{--category:#83e5e5}
+    .entry[data-category="reverse"],.entry[data-category="misc"],.entry[data-category="welcome"]{--category:#ffc08c}
+    .entry[data-category="linux"],.entry[data-category="red"],.entry[data-category="web"]{--category:#c9fa58}
+    .entry:hover,.entry:focus-within{border-color:var(--category)}
+    .entry article{padding:1rem;display:flex;flex-direction:column;align-items:flex-start;width:100%}
+    .meta{display:flex;align-items:center;gap:.35rem .6rem;flex-wrap:wrap;margin-bottom:.65rem;font:650 .72rem/1.4 var(--mono)}
+    .category{color:var(--category)}
+    .platform,.team{color:var(--muted)}
+    .team{border:1px solid #6d527e;padding:.1rem .34rem;color:#e9caff;font:inherit}
+    .entry h3{font-size:1.2rem;line-height:1.2;margin-bottom:.45rem;overflow-wrap:anywhere}
+    .entry p{color:var(--muted);margin-bottom:.9rem;font-size:.92rem}
+    .entry article > a{margin-top:auto;color:var(--lime);font-weight:680;font-size:.875rem;text-underline-offset:.22em}
+    .entry article > a span{margin-left:.2em}
+    .empty{padding:1.2rem;background:var(--surface);border:1px solid var(--line)}
+    .teams{padding-block:0 3.5rem}
+    .team-card{border:1px solid var(--line);border-left:3px solid var(--violet);padding:1.25rem;background:var(--surface)}
+    .team-card h3{margin-bottom:.25rem;font-size:1.6rem}
+    .team-card p{color:var(--muted);margin-bottom:.75rem}.team-card .kicker{color:var(--violet)}
+    .team-card a,.team-card summary{color:var(--lime);text-underline-offset:.22em}
+    .team-card details{margin-top:.8rem}
+    .team-card summary{cursor:pointer;width:fit-content;font-weight:680}
+    .team-card figure{margin:1rem 0 .15rem;max-width:42rem}
+    .team-card img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+    .team-card figcaption{color:var(--muted);font-size:.85rem;margin-top:.35rem}
+    footer{padding:1.25rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+    @media(max-width:55rem){.entries{grid-template-columns:repeat(2,minmax(0,1fr))}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:36rem){.wrap{width:calc(100% - 1.5rem)}.nav{gap:.65rem}.hero .wrap{align-content:end;min-height:29rem;padding-bottom:1.7rem}.hero-art{object-position:82% center}.hero::after{background:linear-gradient(0deg,#100819 3%,#100819e0 37%,#10081928 78%)}.entries{grid-template-columns:1fr}.controls label:first-child{grid-column:1/-1}.controls button{grid-column:1/-1}.nav a:last-child{display:none}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
-  <a class="skip" href="#indice">Saltar al índice</a>
-  <header class="topbar" id="inicio">
+  <a class="skip" href="#catalogo">Saltar al catálogo</a>
+  <header class="topbar">
     <div class="wrap">
-      <a class="brand" href="#inicio"><span class="mark" aria-hidden="true">&gt;_</span> Tzayadet</a>
-      <a class="repo-link" href="https://github.com/tzayadet/CTF">Repositorio <span aria-hidden="true">↗</span></a>
+      <a class="brand" href="#inicio"><span class="mark" aria-hidden="true">&gt;_</span> TZAYADET / CTF</a>
+      <nav class="nav" aria-label="Principal">
+        <a href="#catalogo">Catálogo</a><a href="#equipos">Equipos</a><a href="https://github.com/tzayadet/CTF">GitHub ↗</a>
+      </nav>
     </div>
   </header>
-  <main>
-    <section class="hero" aria-labelledby="titulo">
-      <div class="hero-art" aria-hidden="true"><div class="radar"></div></div>
+  <main id="inicio">
+    <section class="hero" aria-labelledby="title">
+      <div class="hero-fallback" aria-hidden="true"></div>
+      <img class="hero-art" src="https://raw.githubusercontent.com/tzayadet/CTF/main/docs/assets/ctf-arena.png" alt="" width="2172" height="724" fetchpriority="high">
       <div class="wrap">
-        <div class="hero-copy">
-          <p class="eyebrow">CTF / Security Labs</p>
-          <h1 id="titulo">CTF <span>Write-ups</span></h1>
-          <p class="intro">Mis notas de retos CTF, laboratorios de seguridad y ejercicios de SQL. Qué observé, qué pruebas hice y qué aprendí de cada reto.</p>
-          <a class="cta" href="#indice">Explorar el índice <span aria-hidden="true">↓</span></a>
-        </div>
+        <h1 id="title">CTF <span>Arena</span></h1>
+        <p class="intro">Write-ups de competición, retos de SQL y laboratorios de seguridad de Tzayadet.</p>
+        <a class="cta" href="#catalogo">Explorar el catálogo <span aria-hidden="true">↓</span></a>
       </div>
     </section>
-    <section class="catalog wrap" id="indice" aria-labelledby="titulo-indice" tabindex="-1">
-      <div class="catalog-head">
-        <h2 id="titulo-indice">Índice de retos y laboratorios</h2>
-        <p class="count" id="resultados" role="status">28 entradas</p>
+    <section class="catalog wrap" id="catalogo" aria-labelledby="catalog-title">
+      <div class="section-head">
+        <h2 id="catalog-title">Catálogo de retos</h2>
+        <p class="status" id="resultado" role="status">38 entradas</p>
       </div>
-      <div class="filters" id="filtros" hidden>
-        <label>Buscar
-          <input id="buscar" type="search" placeholder="Ej. RedR, SQL, Linux" autocomplete="off" aria-controls="entradas">
-        </label>
-        <label>Categoría
-          <select id="categoria" aria-controls="entradas">
-            <option value="">Todas las categorías</option>
-              <option value="redr">Welcome</option>
-              <option value="reverse">Reverse</option>
-              <option value="dfir">DFIR</option>
-              <option value="linux">Linux</option>
-              <option value="windows">Windows</option>
-              <option value="web">Web</option>
-              <option value="sql">SQL</option>
-              <option value="hunting">Threat Hunting</option>
-              <option value="red">Servicios de red</option>
-              <option value="ia">Seguridad de IA</option>
-              <option value="wifi">Wi-Fi</option>
-              <option value="simulacion">Simulación</option>
-              <option value="otros">Otros</option>
-          </select>
-        </label>
-        <label>Plataforma o contexto
-          <select id="plataforma" aria-controls="entradas">
-            <option value="">Todas las plataformas</option>
-            <option>Codewars</option>
-            <option>Hackviser</option>
-            <option>Kahoot</option>
-            <option>Laboratorio</option>
-            <option>Lakera</option>
-            <option>Lost at SQL</option>
-            <option>No Country</option>
-            <option>OverTheWire</option>
-            <option>Práctica de consultas</option>
-            <option>RedR</option>
-            <option>Simulación formativa</option>
-            <option>Six Hack Academy</option>
-            <option>SQL Police Department</option>
-            <option>VulnHub</option>
-            <option>WiFiChallenge Lab</option>
-          </select>
-        </label>
+      <div class="controls" id="filtros" hidden>
+        <label>Buscar <input id="buscar" type="search" placeholder="Reto, técnica, plataforma o equipo" aria-controls="entradas"></label>
+        <label>Categoría <select id="categoria" aria-controls="entradas"><option value="">Todas las categorías</option><option value="crypto">Criptografía</option><option value="hunting">Detección y Threat Hunting</option><option value="dfir">DFIR</option><option value="linux">Linux</option><option value="misc">Misc</option><option value="osint">OSINT</option><option value="otros">Otros</option><option value="reverse">Reverse</option><option value="ia">Seguridad de IA</option><option value="red">Servicios de red</option><option value="simulacion">Simulación</option><option value="sql">SQL</option><option value="web">Web</option><option value="welcome">Welcome</option><option value="wifi">Wi-Fi</option><option value="windows">Windows</option></select></label>
+        <label>Plataforma <select id="plataforma" aria-controls="entradas"><option value="">Todas las plataformas</option><option>8200 Cyber Bootcamp</option><option>Codewars</option><option>Hackviser</option><option>Kahoot</option><option>Laboratorio</option><option>Lakera</option><option>Lost at SQL</option><option>No Country</option><option>OverTheWire</option><option>Práctica de consultas</option><option>RedR · Noviembre 2026</option><option>Simulación formativa</option><option>Six Hack Academy</option><option>SQL Police Department</option><option>Umbral CTF</option><option>VulnHub</option><option>WiFiChallenge Lab</option></select></label>
+        <button id="limpiar" type="button">Limpiar filtros</button>
       </div>
       <ul class="entries" id="entradas">
-        <li class="entry" data-category="redr" data-platform="RedR">
+        <li class="entry" data-category="welcome" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="entry-meta"><span>Welcome</span><span>RedR · 10 pts</span></div>
-            <h3>D</h3>
+            <div class="meta"><span class="category">Welcome</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Arachne</a></div>
+            <h3>D · First Dig</h3>
             <p>Reto de bienvenida de la clasificación.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#d--10-puntos" aria-label="Leer D en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#d--10-puntos" aria-label="Leer write-up — D · First Dig">Leer write-up <span aria-hidden="true">↗</span></a>
           </article>
         </li>
-        <li class="entry" data-category="reverse" data-platform="RedR">
+        <li class="entry" data-category="reverse" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="entry-meta"><span>Reverse</span><span>RedR · 100 pts</span></div>
-            <h3>GD</h3>
+            <div class="meta"><span class="category">Reverse</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Arachne</a></div>
+            <h3>GD · Grave Digger</h3>
             <p>Análisis estático de un ejecutable ELF.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#gd--reverse--100-puntos" aria-label="Leer GD en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#gd--reverse--100-puntos" aria-label="Leer write-up — GD · Grave Digger">Leer write-up <span aria-hidden="true">↗</span></a>
           </article>
         </li>
-        <li class="entry" data-category="dfir" data-platform="RedR">
+        <li class="entry" data-category="dfir" data-platform="RedR · Noviembre 2026">
           <article>
-            <div class="entry-meta"><span>DFIR</span><span>RedR · 100 pts</span></div>
-            <h3>hu.man?</h3>
+            <div class="meta"><span class="category">DFIR</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Arachne</a></div>
+            <h3>hu.man? · only human??!</h3>
             <p>Análisis de audio WAV y lectura de un espectrograma.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#human--dfir--100-puntos" aria-label="Leer hu.man? en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#human--dfir--100-puntos" aria-label="Leer write-up — hu.man? · only human??!">Leer write-up <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="misc" data-platform="RedR · Noviembre 2026">
+          <article>
+            <div class="meta"><span class="category">Misc</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Arachne</a></div>
+            <h3>Ouija</h3>
+            <p>Resolución de equipo registrada en la clasificación de RedR.</p>
+            <a href="https://qualification.redx.site/teams/216" aria-label="Ver clasificación — Ouija">Ver clasificación <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="misc" data-platform="RedR · Noviembre 2026">
+          <article>
+            <div class="meta"><span class="category">Misc</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Arachne</a></div>
+            <h3>Grave automaton</h3>
+            <p>Resolución de equipo registrada en la clasificación de RedR.</p>
+            <a href="https://qualification.redx.site/teams/216" aria-label="Ver clasificación — Grave automaton">Ver clasificación <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="misc" data-platform="RedR · Noviembre 2026">
+          <article>
+            <div class="meta"><span class="category">Misc</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Arachne</a></div>
+            <h3>Tombstone typeface</h3>
+            <p>Resolución de equipo registrada en la clasificación de RedR.</p>
+            <a href="https://qualification.redx.site/teams/216" aria-label="Ver clasificación — Tombstone typeface">Ver clasificación <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="osint" data-platform="RedR · Noviembre 2026">
+          <article>
+            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Arachne</a></div>
+            <h3>The Only Guests</h3>
+            <p>Resolución de equipo registrada en la clasificación de RedR.</p>
+            <a href="https://qualification.redx.site/teams/216" aria-label="Ver clasificación — The Only Guests">Ver clasificación <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="osint" data-platform="RedR · Noviembre 2026">
+          <article>
+            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Arachne</a></div>
+            <h3>Ten Years Is Long Enough</h3>
+            <p>Resolución de equipo registrada en la clasificación de RedR.</p>
+            <a href="https://qualification.redx.site/teams/216" aria-label="Ver clasificación — Ten Years Is Long Enough">Ver clasificación <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="osint" data-platform="RedR · Noviembre 2026">
+          <article>
+            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Arachne</a></div>
+            <h3>Russian zombi</h3>
+            <p>Resolución de equipo registrada en la clasificación de RedR.</p>
+            <a href="https://qualification.redx.site/teams/216" aria-label="Ver clasificación — Russian zombi">Ver clasificación <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="osint" data-platform="RedR · Noviembre 2026">
+          <article>
+            <div class="meta"><span class="category">OSINT</span><span class="platform">RedR · Noviembre 2026</span><a class="team" href="#redr">Arachne</a></div>
+            <h3>Ashes in the Water</h3>
+            <p>Resolución de equipo registrada en la clasificación de RedR.</p>
+            <a href="https://qualification.redx.site/teams/216" aria-label="Ver clasificación — Ashes in the Water">Ver clasificación <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="linux" data-platform="OverTheWire">
           <article>
-            <div class="entry-meta"><span>Linux</span><span>OverTheWire</span></div>
+            <div class="meta"><span class="category">Linux</span><span class="platform">OverTheWire</span></div>
             <h3>Bandit</h3>
             <p>Retos progresivos de terminal, permisos y fundamentos Linux.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Bandit.md" aria-label="Leer Bandit en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Bandit.md" aria-label="Leer notas — Bandit">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="linux" data-platform="Hackviser">
           <article>
-            <div class="entry-meta"><span>Linux</span><span>Hackviser</span></div>
+            <div class="meta"><span class="category">Linux</span><span class="platform">Hackviser</span></div>
             <h3>Captain Linux</h3>
             <p>Enumeración y análisis en una máquina de laboratorio.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/CaptainLinux.md" aria-label="Leer Captain Linux en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/CaptainLinux.md" aria-label="Leer notas — Captain Linux">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="linux" data-platform="VulnHub">
           <article>
-            <div class="entry-meta"><span>Linux</span><span>VulnHub</span></div>
+            <div class="meta"><span class="category">Linux</span><span class="platform">VulnHub</span></div>
             <h3>Empire Breakout</h3>
             <p>Reconocimiento y análisis de una máquina vulnerable de VulnHub.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/EmpireBreakout.md" aria-label="Leer Empire Breakout en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/EmpireBreakout.md" aria-label="Leer notas — Empire Breakout">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="linux" data-platform="VulnHub">
           <article>
-            <div class="entry-meta"><span>Linux</span><span>VulnHub</span></div>
+            <div class="meta"><span class="category">Linux</span><span class="platform">VulnHub</span></div>
             <h3>The Planets · Earth</h3>
             <p>Notas de resolución de la máquina Earth.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/ThePlanetsEarth.md" aria-label="Leer The Planets · Earth en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/ThePlanetsEarth.md" aria-label="Leer notas — The Planets · Earth">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
-        <li class="entry" data-category="linux" data-platform="Laboratorio">
+        <li class="entry" data-category="linux" data-platform="Umbral CTF">
           <article>
-            <div class="entry-meta"><span>Linux</span><span>Laboratorio</span></div>
+            <div class="meta"><span class="category">Linux</span><span class="platform">Umbral CTF</span></div>
             <h3>Escalada en el Servidor</h3>
             <p>Apuntes de acceso SSH y permisos en un servidor de prácticas.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/EscaladaEnServidor.md" aria-label="Leer Escalada en el Servidor en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/EscaladaEnServidor.md" aria-label="Leer notas — Escalada en el Servidor">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="windows" data-platform="Hackviser">
           <article>
-            <div class="entry-meta"><span>Windows</span><span>Hackviser</span></div>
+            <div class="meta"><span class="category">Windows</span><span class="platform">Hackviser</span></div>
             <h3>Windows RDC</h3>
             <p>Práctica de acceso remoto y administración en Windows.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Windows_RDC.md" aria-label="Leer Windows RDC en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Windows_RDC.md" aria-label="Leer notas — Windows RDC">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="windows" data-platform="Hackviser">
           <article>
-            <div class="entry-meta"><span>Windows</span><span>Hackviser</span></div>
+            <div class="meta"><span class="category">Windows</span><span class="platform">Hackviser</span></div>
             <h3>Windows PowerShell</h3>
             <p>Uso de PowerShell en un entorno de prácticas.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Windows_Powershell.md" aria-label="Leer Windows PowerShell en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Windows_Powershell.md" aria-label="Leer notas — Windows PowerShell">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="web" data-platform="Six Hack Academy">
           <article>
-            <div class="entry-meta"><span>Web</span><span>Six Hack Academy</span></div>
+            <div class="meta"><span class="category">Web</span><span class="platform">Six Hack Academy</span></div>
             <h3>EdgeCache</h3>
             <p>Práctica de seguridad web centrada en el comportamiento de la caché.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/EdgeCache.md" aria-label="Leer EdgeCache en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/EdgeCache.md" aria-label="Leer notas — EdgeCache">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
-        <li class="entry" data-category="web" data-platform="Laboratorio">
+        <li class="entry" data-category="web" data-platform="Laboratorio" data-tags="sql">
           <article>
-            <div class="entry-meta"><span>Web</span><span>Laboratorio</span></div>
+            <div class="meta"><span class="category">Web</span><span class="platform">Laboratorio</span></div>
             <h3>Boolean-based SQL Injection</h3>
             <p>Observaciones sobre consultas y respuestas booleanas.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/BooleanSQL_Injection.md" aria-label="Leer Boolean-based SQL Injection en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/BooleanSQL_Injection.md" aria-label="Leer notas — Boolean-based SQL Injection">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
-        <li class="entry" data-category="web" data-platform="Hackviser">
+        <li class="entry" data-category="web" data-platform="Hackviser" data-tags="sql">
           <article>
-            <div class="entry-meta"><span>Web</span><span>Hackviser</span></div>
+            <div class="meta"><span class="category">Web</span><span class="platform">Hackviser</span></div>
             <h3>MySQL Query Gate</h3>
             <p>Consultas MySQL y validación de entradas en un reto guiado.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/MySQL%20Query%20Gate.md" aria-label="Leer MySQL Query Gate en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/MySQL%20Query%20Gate.md" aria-label="Leer notas — MySQL Query Gate">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="web" data-platform="Laboratorio">
           <article>
-            <div class="entry-meta"><span>Web</span><span>Laboratorio</span></div>
+            <div class="meta"><span class="category">Web</span><span class="platform">Laboratorio</span></div>
             <h3>Query Gate</h3>
             <p>Laboratorio práctico sobre consultas web.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Query_Gate.md" aria-label="Leer Query Gate en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Query_Gate.md" aria-label="Leer notas — Query Gate">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="web" data-platform="Laboratorio">
           <article>
-            <div class="entry-meta"><span>Web</span><span>Laboratorio</span></div>
+            <div class="meta"><span class="category">Web</span><span class="platform">Laboratorio</span></div>
             <h3>Secure Command</h3>
             <p>Validación de entradas en una aplicación que ejecuta comandos.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Secure_Command.md" aria-label="Leer Secure Command en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Secure_Command.md" aria-label="Leer notas — Secure Command">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="sql" data-platform="Práctica de consultas">
           <article>
-            <div class="entry-meta"><span>SQL</span><span>Práctica de consultas</span></div>
+            <div class="meta"><span class="category">SQL</span><span class="platform">Práctica de consultas</span></div>
             <h3>SQL Basics</h3>
             <p>Apuntes y ejercicios de consultas, filtros, ordenación y agregaciones.</p>
-            <a href="https://github.com/tzayadet/SQL-Basics" aria-label="Ver ejercicios de SQL Basics en GitHub">Ver ejercicios <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/SQL-Basics" aria-label="Leer notas — SQL Basics">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="sql" data-platform="SQL Police Department">
           <article>
-            <div class="entry-meta"><span>SQL</span><span>SQL Police Department</span></div>
+            <div class="meta"><span class="category">SQL</span><span class="platform">SQL Police Department</span></div>
             <h3>SQL Police Department</h3>
             <p>Diez ejercicios de consultas sobre una base de datos policial ficticia.</p>
-            <a href="https://github.com/tzayadet/SQL-Police-Department" aria-label="Ver soluciones de SQL Police Department en GitHub">Ver soluciones <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/SQL-Police-Department" aria-label="Ver soluciones — SQL Police Department">Ver soluciones <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="sql" data-platform="Lost at SQL">
           <article>
-            <div class="entry-meta"><span>SQL</span><span>Lost at SQL</span></div>
+            <div class="meta"><span class="category">SQL</span><span class="platform">Lost at SQL</span></div>
             <h3>Lost at SQL</h3>
             <p>Ocho retos progresivos de SQL con una historia y una base de datos ficticia.</p>
-            <a href="https://github.com/tzayadet/SQL-Lost-at-SQL" aria-label="Ver soluciones de Lost at SQL en GitHub">Ver soluciones <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/SQL-Lost-at-SQL" aria-label="Ver soluciones — Lost at SQL">Ver soluciones <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="sql" data-platform="Codewars">
           <article>
-            <div class="entry-meta"><span>SQL</span><span>Codewars</span></div>
+            <div class="meta"><span class="category">SQL</span><span class="platform">Codewars</span></div>
             <h3>SQL · Simple WHERE and ORDER BY</h3>
             <p>Solución al kata de filtrado y ordenación con WHERE y ORDER BY.</p>
-            <a href="https://github.com/tzayadet/Codewars/blob/main/sql_simple_where_order_by.sql" aria-label="Ver solución de SQL · Simple WHERE and ORDER BY en GitHub">Ver solución <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/Codewars/blob/main/sql_simple_where_order_by.sql" aria-label="Ver solución — SQL · Simple WHERE and ORDER BY">Ver solución <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="red" data-platform="Laboratorio">
           <article>
-            <div class="entry-meta"><span>Servicios de red</span><span>Laboratorio</span></div>
+            <div class="meta"><span class="category">Servicios de red</span><span class="platform">Laboratorio</span></div>
             <h3>ProFTPD CVE-2015-3306</h3>
             <p>Análisis de una vulnerabilidad de ProFTPD en un entorno controlado.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/ProFTPD_CVE-2015-3306.md" aria-label="Leer ProFTPD CVE-2015-3306 en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/ProFTPD_CVE-2015-3306.md" aria-label="Leer notas — ProFTPD CVE-2015-3306">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="red" data-platform="Laboratorio">
           <article>
-            <div class="entry-meta"><span>Servicios de red</span><span>Laboratorio</span></div>
+            <div class="meta"><span class="category">Servicios de red</span><span class="platform">Laboratorio</span></div>
             <h3>Telnet Recon</h3>
             <p>Reconocimiento de un servicio Telnet en laboratorio.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Telnet_Recon.md" aria-label="Leer Telnet Recon en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Telnet_Recon.md" aria-label="Leer notas — Telnet Recon">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="ia" data-platform="Lakera">
           <article>
-            <div class="entry-meta"><span>Seguridad de IA</span><span>Lakera</span></div>
+            <div class="meta"><span class="category">Seguridad de IA</span><span class="platform">Lakera</span></div>
             <h3>Gandalf CTF AI</h3>
             <p>Notas del CTF de Lakera sobre inyección de instrucciones.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Gandalf_CTF_AI.md" aria-label="Leer Gandalf CTF AI en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Gandalf_CTF_AI.md" aria-label="Leer notas — Gandalf CTF AI">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="wifi" data-platform="WiFiChallenge Lab">
           <article>
-            <div class="entry-meta"><span>Wi-Fi</span><span>WiFiChallenge Lab</span></div>
+            <div class="meta"><span class="category">Wi-Fi</span><span class="platform">WiFiChallenge Lab</span></div>
             <h3>WiFiChallenge Lab 2025</h3>
             <p>Prácticas de análisis y seguridad de redes inalámbricas.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/PentestingCTF.md" aria-label="Leer WiFiChallenge Lab 2025 en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/PentestingCTF.md" aria-label="Leer notas — WiFiChallenge Lab 2025">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="hunting" data-platform="Laboratorio">
           <article>
-            <div class="entry-meta"><span>Threat Hunting</span><span>Laboratorio</span></div>
+            <div class="meta"><span class="category">Threat Hunting</span><span class="platform">Laboratorio</span></div>
             <h3>Glass Sentinel</h3>
             <p>Ejercicio de detección que correlaciona fallos de autenticación y exportaciones de datos.</p>
-            <a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL" aria-label="Ver laboratorio de Glass Sentinel en GitHub">Ver laboratorio <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/Threat-Hunting-_GLASS-SENTINEL" aria-label="Ver laboratorio — Glass Sentinel">Ver laboratorio <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="simulacion" data-platform="Simulación formativa">
           <article>
-            <div class="entry-meta"><span>Simulación</span><span>Simulación formativa</span></div>
+            <div class="meta"><span class="category">Simulación</span><span class="platform">Simulación formativa</span></div>
             <h3>ENS Blackout</h3>
             <p>Simulador interactivo de auditoría y gestión de riesgos según el ENS.</p>
-            <a href="https://github.com/tzayadet/ENS_Blackout" aria-label="Ver simulador de ENS Blackout en GitHub">Ver simulador <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/ENS_Blackout" aria-label="Ver simulador — ENS Blackout">Ver simulador <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="simulacion" data-platform="No Country">
           <article>
-            <div class="entry-meta"><span>Simulación</span><span>No Country</span></div>
+            <div class="meta"><span class="category">Simulación</span><span class="platform">No Country</span></div>
             <h3>No Country · Septiembre 2025</h3>
             <p>Informe de una simulación formativa.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/NoCountrySim_Sep25.md" aria-label="Leer No Country · Septiembre 2025 en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/NoCountrySim_Sep25.md" aria-label="Leer notas — No Country · Septiembre 2025">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="otros" data-platform="Laboratorio">
           <article>
-            <div class="entry-meta"><span>Otros</span><span>Laboratorio</span></div>
+            <div class="meta"><span class="category">Otros</span><span class="platform">Laboratorio</span></div>
             <h3>Command Challenge</h3>
             <p>Ejercicios de terminal y análisis de resultados.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/Command_Challenge.md" aria-label="Leer Command Challenge en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Command_Challenge.md" aria-label="Leer notas — Command Challenge">Leer notas <span aria-hidden="true">↗</span></a>
           </article>
         </li>
         <li class="entry" data-category="otros" data-platform="Kahoot">
           <article>
-            <div class="entry-meta"><span>Otros</span><span>Kahoot</span></div>
+            <div class="meta"><span class="category">Otros</span><span class="platform">Kahoot</span></div>
             <h3>IT Challenge · Kahoot 2025</h3>
             <p>Apuntes de la actividad formativa.</p>
-            <a href="https://github.com/tzayadet/CTF/blob/main/ITChallengeKahoot2025.md" aria-label="Leer IT Challenge · Kahoot 2025 en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/tzayadet/CTF/blob/main/ITChallengeKahoot2025.md" aria-label="Leer notas — IT Challenge · Kahoot 2025">Leer notas <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="dfir" data-platform="8200 Cyber Bootcamp">
+          <article>
+            <div class="meta"><span class="category">DFIR</span><span class="platform">8200 Cyber Bootcamp</span></div>
+            <h3>Respuesta a incidentes y forense</h3>
+            <p>Laboratorio con evidencias, registros e informe forense.</p>
+            <a href="https://github.com/tzayadet/8200Bootcamp/blob/main/02-incident-resp-forensics/README.md" aria-label="Ver laboratorio — Respuesta a incidentes y forense">Ver laboratorio <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="hunting" data-platform="8200 Cyber Bootcamp">
+          <article>
+            <div class="meta"><span class="category">Detección</span><span class="platform">8200 Cyber Bootcamp</span></div>
+            <h3>Detección en SecOps</h3>
+            <p>Práctica de detección con datos de laboratorio y reglas de análisis.</p>
+            <a href="https://github.com/tzayadet/8200Bootcamp/blob/main/03-secops-detect/README.md" aria-label="Ver laboratorio — Detección en SecOps">Ver laboratorio <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="crypto" data-platform="8200 Cyber Bootcamp">
+          <article>
+            <div class="meta"><span class="category">Criptografía</span><span class="platform">8200 Cyber Bootcamp</span></div>
+            <h3>Criptografía aplicada</h3>
+            <p>Ejercicios de criptografía con soluciones y pruebas.</p>
+            <a href="https://github.com/tzayadet/8200Bootcamp/blob/main/02-cryptography/README.md" aria-label="Ver laboratorio — Criptografía aplicada">Ver laboratorio <span aria-hidden="true">↗</span></a>
           </article>
         </li>
       </ul>
-      <div class="empty" id="sin-resultados" hidden>
-        <p>No hay entradas que coincidan con la búsqueda y los filtros.</p>
-        <button class="reset" type="button" id="limpiar">Limpiar filtros</button>
-      </div>
+      <p class="empty" id="sin-resultados" hidden>No hay entradas con esos filtros.</p>
+    </section>
+    <section class="teams wrap" id="equipos" aria-labelledby="teams-title">
+      <h2 id="teams-title">Equipos</h2>
+      <article class="team-card" id="redr">
+        <p class="kicker">RedR · Noviembre 2026</p>
+        <h3>Arachne</h3>
+        <p>Equipo de Tzayadet en la clasificación de RedReaper del 27 de noviembre.</p>
+        <a href="https://qualification.redx.site/teams/216">Ver clasificación de Arachne ↗</a>
+        <details>
+          <summary>Ver captura de RedR</summary>
+          <figure>
+            <a href="https://raw.githubusercontent.com/tzayadet/CTF/main/docs/assets/redr-arachne.png"><img src="https://raw.githubusercontent.com/tzayadet/CTF/main/docs/assets/redr-arachne.png" alt="Captura de RedReaper con el equipo Arachne, sus integrantes y los retos resueltos en la clasificación." width="1054" height="1792" loading="lazy"></a>
+            <figcaption>Clasificación de RedReaper · 27 de noviembre de 2026</figcaption>
+          </figure>
+        </details>
+      </article>
     </section>
   </main>
-  <footer>
-    <div class="wrap">
-      <span>Documentación personal de CTF y laboratorios autorizados</span>
-      <a href="https://github.com/tzayadet/CTF#readme">Leer el README en GitHub</a>
-    </div>
-  </footer>
+  <footer><div class="wrap"><a href="https://github.com/tzayadet">Tzayadet</a> · <a href="https://github.com/tzayadet/CTF">Repositorio y documentación</a></div></footer>
   <script>
     const search = document.querySelector("#buscar");
     const category = document.querySelector("#categoria");
     const platform = document.querySelector("#plataforma");
-    const count = document.querySelector("#resultados");
+    const result = document.querySelector("#resultado");
     const empty = document.querySelector("#sin-resultados");
-
-    function normalize(text) {
-      return text.toLocaleLowerCase("es").normalize("NFD").replace(/\p{Diacritic}/gu, "");
-    }
-
-    const entries = Array.from(document.querySelectorAll(".entry"), (element) => ({
-      element,
-      haystack: normalize(element.dataset.platform + " " + element.textContent)
+    const normalize = value => value.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase();
+    const entries = [...document.querySelectorAll("#entradas > li")].map(card => ({
+      card,
+      text: normalize(card.textContent + " " + (card.dataset.tags || ""))
     }));
-
-    function renderResults() {
-      const terms = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
+    function filter() {
+      const terms = normalize(search.value).trim().split(/\s+/).filter(Boolean);
       let visible = 0;
-      for (const { element, haystack } of entries) {
-        const matches = (!category.value || element.dataset.category === category.value)
-          && (!platform.value || element.dataset.platform === platform.value)
-          && terms.every((term) => haystack.includes(term));
-        element.hidden = !matches;
-        visible += Number(matches);
+      for (const {card, text} of entries) {
+        const matchesCategory = !category.value || card.dataset.category === category.value ||
+          (category.value === "sql" && card.dataset.tags?.includes("sql"));
+        const matchesPlatform = !platform.value || card.dataset.platform === platform.value;
+        const show = matchesCategory && matchesPlatform && terms.every(term => text.includes(term));
+        card.hidden = !show;
+        visible += Number(show);
       }
-      count.textContent = visible === entries.length
-        ? entries.length + " entradas"
-        : visible + " de " + entries.length + " entradas";
       empty.hidden = visible > 0;
+      result.textContent = visible === 1 ? "1 entrada" : visible + " entradas";
     }
-
-    search.addEventListener("input", renderResults);
-    category.addEventListener("change", renderResults);
-    platform.addEventListener("change", renderResults);
+    search.addEventListener("input", filter);
+    category.addEventListener("change", filter);
+    platform.addEventListener("change", filter);
     document.querySelector("#limpiar").addEventListener("click", () => {
-      search.value = "";
-      category.value = "";
-      platform.value = "";
+      search.value = category.value = platform.value = "";
+      filter();
       search.focus();
-      renderResults();
     });
     document.querySelector("#filtros").hidden = false;
-    renderResults();
+    filter();
   </script>
 </body>
 </html>
