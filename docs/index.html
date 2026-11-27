@@ -1,23 +1,401 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Colección personal de write-ups CTF, laboratorios de Linux, Windows, web, servicios de red y seguridad aplicada."><title>CTF Write-ups & Security Labs</title><style>
-:root{color-scheme:dark;--bg:#0b1016;--panel:#121b25;--line:#2b3b4a;--text:#e7edf4;--muted:#9eacb9;--accent:#7fd8bd}*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 10% 0,#17352f,transparent 40%),var(--bg);color:var(--text);font:15px/1.6 system-ui,sans-serif}main{max-width:1040px;margin:auto;padding:58px 24px}.eyebrow{font:600 12px ui-monospace,monospace;letter-spacing:.16em;color:var(--accent)}h1{font-size:clamp(38px,7vw,64px);line-height:1.05;letter-spacing:-.05em;margin:14px 0}p{color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:28px 0}.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px}.card h2{font-size:16px;margin:6px 0}.card p{font-size:13px;margin:0 0 12px}.tag{font:11px ui-monospace,monospace;color:var(--accent);letter-spacing:.12em;text-transform:uppercase}a{color:var(--accent)}.note{padding:16px;border-left:2px solid var(--accent);background:var(--panel)}footer{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
-</style></head><body><main><div class="eyebrow">CTF · WRITE-UPS · SECURITY LABS</div><h1>Practice.<br>Investigate.<br>Document.</h1><p>Notas técnicas personales de retos CTF y laboratorios autorizados. Cada documento recoge el contexto y las evidencias conservadas para explicar el aprendizaje.</p><div class="grid">
-<article class="card"><div class="tag">LINUX</div><h2>Bandit</h2><p>Retos progresivos de terminal, permisos y fundamentos Linux.</p><a href="https://github.com/tzayadet/CTF/blob/main/Bandit.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">LINUX</div><h2>Captain Linux</h2><p>Práctica de enumeración y análisis en laboratorio.</p><a href="https://github.com/tzayadet/CTF/blob/main/CaptainLinux.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">LINUX</div><h2>Empire Breakout</h2><p>Máquina vulnerable de laboratorio.</p><a href="https://github.com/tzayadet/CTF/blob/main/EmpireBreakout.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">LINUX</div><h2>The Planets: Earth</h2><p>Notas de resolución de una máquina VulnHub.</p><a href="https://github.com/tzayadet/CTF/blob/main/ThePlanetsEarth.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">WINDOWS</div><h2>Windows RDC</h2><p>Práctica de administración y seguridad Windows.</p><a href="https://github.com/tzayadet/CTF/blob/main/Windows_RDC.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">WINDOWS</div><h2>Windows PowerShell</h2><p>Comandos y técnicas de laboratorio.</p><a href="https://github.com/tzayadet/CTF/blob/main/Windows_Powershell.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">WEB</div><h2>EdgeCache</h2><p>Práctica de seguridad web.</p><a href="https://github.com/tzayadet/CTF/blob/main/EdgeCache.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">WEB</div><h2>Boolean SQL Injection</h2><p>Ejercicio de inyección SQL basada en condiciones booleanas.</p><a href="https://github.com/tzayadet/CTF/blob/main/BooleanSQL_Injection.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">WEB</div><h2>MySQL Query Gate</h2><p>Consultas y validación de entradas en un reto guiado.</p><a href="https://github.com/tzayadet/CTF/blob/main/MySQL%20Query%20Gate.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">WEB</div><h2>Query Gate</h2><p>Laboratorio práctico de consultas.</p><a href="https://github.com/tzayadet/CTF/blob/main/Query_Gate.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">WEB</div><h2>Secure Command</h2><p>Práctica sobre validación y ejecución segura de comandos.</p><a href="https://github.com/tzayadet/CTF/blob/main/Secure_Command.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">NETWORK SERVICES</div><h2>ProFTPD CVE-2015-3306</h2><p>Estudio de una vulnerabilidad en entorno controlado.</p><a href="https://github.com/tzayadet/CTF/blob/main/ProFTPD_CVE-2015-3306.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">NETWORK SERVICES</div><h2>Telnet Recon</h2><p>Reconocimiento de servicios en laboratorio.</p><a href="https://github.com/tzayadet/CTF/blob/main/Telnet_Recon.md">Abrir write-up</a></article>
-<article class="card"><div class="tag">AI SECURITY</div><h2>Gandalf CTF AI</h2><p>Notas de prompt injection y seguridad de modelos.</p><a href="https://github.com/tzayadet/CTF/blob/main/Gandalf_CTF_AI.md">Abrir notas</a></article>
-<article class="card"><div class="tag">WIRELESS</div><h2>WiFiChallenge Lab</h2><p>Prácticas de seguridad Wi-Fi.</p><a href="https://github.com/tzayadet/CTF/blob/main/PentestingCTF.md">Abrir notas</a></article>
-<article class="card"><div class="tag">SIMULATION</div><h2>No Country · Sep 2025</h2><p>Informe de una simulación formativa.</p><a href="https://github.com/tzayadet/CTF/blob/main/NoCountrySim_Sep25.md">Abrir informe</a></article>
-<article class="card"><div class="tag">OTHER</div><h2>Command Challenge</h2><p>Ejercicios de terminal.</p><a href="https://github.com/tzayadet/CTF/blob/main/Command_Challenge.md">Abrir notas</a></article>
-<article class="card"><div class="tag">OTHER</div><h2>IT Challenge · Kahoot 2025</h2><p>Actividad formativa y apuntes.</p><a href="https://github.com/tzayadet/CTF/blob/main/ITChallengeKahoot2025.md">Abrir notas</a></article>
-</div><p class="note">Los write-ups corresponden a plataformas CTF, máquinas vulnerables y laboratorios autorizados. No son auditorías independientes ni validaciones de seguridad de productos reales. Consulta siempre el contexto y las condiciones del reto original.</p><footer><a href="https://github.com/tzayadet/CTF">Repositorio y documentación completa</a></footer></main></body></html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Retos CTF y laboratorios de Tzayadet. Explora write-ups de análisis forense, reversing, Linux, Windows y seguridad web.">
+  <meta name="theme-color" content="#10130f">
+  <title>CTF Write-ups &amp; Security Labs · Tzayadet</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2310130f'/%3E%3Cpath d='M7 9l7 7-7 7m10 0h8' fill='none' stroke='%23d2fc76' stroke-width='2'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #10130f;
+      --panel: #171b15;
+      --line: #343c32;
+      --text: #f3f5eb;
+      --muted: #b6c0af;
+      --accent: #d2fc76;
+      --mono: "IBM Plex Mono", "Cascadia Code", Consolas, monospace;
+      --body: "Inter", "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 1rem/1.55 var(--body); }
+    a { color: inherit; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(100% - 2 * clamp(1rem, 4vw, 3.5rem), 82rem); margin-inline: auto; }
+    .skip { position: absolute; z-index: 4; inset: .75rem auto auto .75rem; padding: .6rem 1rem; background: var(--accent); color: var(--bg); transform: translateY(-200%); }
+    .skip:focus { transform: translateY(0); }
+    .topbar { border-bottom: 1px solid var(--line); }
+    .topbar .wrap { min-height: 4.4rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .brand, .repo-link { font: 600 .82rem/1.3 var(--mono); text-decoration: none; }
+    .brand { display: flex; align-items: center; gap: .7rem; }
+    .mark { display: grid; place-items: center; width: 2rem; height: 2rem; border: 1px solid #6c893f; color: var(--accent); }
+    .repo-link { color: var(--muted); }
+    .repo-link:hover, footer a:hover { color: var(--accent); }
+    .hero { position: relative; overflow: hidden; isolation: isolate; border-bottom: 1px solid var(--line); }
+    .hero .wrap { padding-block: clamp(4rem, 8vw, 8rem); }
+    .hero-art {
+      position: absolute; z-index: -1; inset: 0 0 0 41%; overflow: hidden;
+      background: radial-gradient(ellipse at 70% 44%, #3b5428, transparent 66%),
+        repeating-linear-gradient(90deg, transparent 0 2.45rem, #badb8814 2.45rem 2.5rem),
+        repeating-linear-gradient(transparent 0 2.45rem, #badb8814 2.45rem 2.5rem);
+      mask-image: linear-gradient(90deg, transparent, #000 38%);
+    }
+    .radar {
+      position: absolute; width: clamp(23rem, 55vw, 55rem); aspect-ratio: 1; top: 47%; left: 55%;
+      transform: translate(-50%, -50%); border-radius: 50%;
+      background:
+        radial-gradient(circle at 63% 29%, #e0ffac 0 2px, #b9f46d6b 3px, transparent 9px),
+        radial-gradient(circle at 33% 56%, #d3ff80 0 2px, #a7e15450 3px, transparent 10px),
+        radial-gradient(circle at 73% 60%, #d3ff80 0 2px, #a7e15450 3px, transparent 11px),
+        repeating-radial-gradient(circle, transparent 0 8.7%, #b1e36a55 8.8% 9%, transparent 9.2% 11.7%),
+        conic-gradient(from 280deg, transparent 42%, #c0fb3e07 78%, #adfb5440 99.7%, #d6ff87ba 99.95%, transparent);
+      box-shadow: inset 0 0 5rem #9fcb5540;
+    }
+    .hero-copy { position: relative; max-width: 45rem; }
+    .eyebrow { margin: 0 0 1.15rem; color: var(--accent); font: 600 .78rem/1.5 var(--mono); letter-spacing: .15em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 10ch; margin-bottom: 1.5rem; font-size: clamp(3.6rem, 10vw, 9rem); font-weight: 780; line-height: .88; letter-spacing: -.083em; }
+    h1 span { color: var(--accent); }
+    .intro { max-width: 35rem; margin-bottom: 1.8rem; color: var(--muted); font-size: clamp(1rem, 2vw, 1.2rem); }
+    .cta { display: inline-flex; align-items: center; gap: .95rem; padding: .72rem 1rem; border: 1px solid var(--accent); background: var(--accent); color: #181f0d; font-weight: 750; text-decoration: none; }
+    .cta:hover { background: #eaffb9; }
+    .catalog { padding-block: clamp(2.5rem, 6vw, 5rem); }
+    .catalog-head { display: flex; align-items: end; justify-content: space-between; gap: 1rem; margin-bottom: 1.35rem; }
+    h2 { margin-bottom: 0; font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.05; letter-spacing: -.045em; }
+    .count { margin: 0; color: var(--accent); font: .78rem/1.45 var(--mono); text-align: right; }
+    .filters { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); gap: .85rem; margin: 0 0 1.35rem; }
+    .filters label { display: grid; gap: .35rem; color: var(--muted); font: .78rem/1.4 var(--mono); }
+    .filters input, .filters select, .reset {
+      min-height: 2.95rem; width: 100%; min-width: 0; padding: .55rem .75rem;
+      border: 1px solid #566350; border-radius: .25rem; background: var(--panel);
+      color: var(--text); font: .95rem/1.3 var(--body);
+    }
+    .filters input::placeholder { color: #a7b29f; }
+    .entries { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr)); gap: .85rem; padding: 0; margin: 0; list-style: none; }
+    .entry article { display: flex; flex-direction: column; height: 100%; min-height: 13rem; padding: 1.15rem; border: 1px solid var(--line); border-radius: .28rem; background: var(--panel); }
+    .entry article:hover, .entry article:focus-within { border-color: #788c5a; }
+    .entry[data-platform="RedR"] article { background: linear-gradient(145deg, #252e1b, var(--panel) 66%); border-top-color: #789a4b; }
+    .entry-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem; margin-bottom: 1.15rem; color: var(--accent); font: .74rem/1.35 var(--mono); }
+    h3 { margin-bottom: .45rem; font-size: 1.23rem; line-height: 1.24; letter-spacing: -.02em; }
+    .entry p, .empty p { margin-bottom: 1.2rem; color: var(--muted); font-size: .9rem; }
+    .entry a { align-self: start; margin-top: auto; color: var(--text); font: 600 .8rem/1.35 var(--mono); text-underline-offset: .25em; }
+    .entry a:hover { color: var(--accent); }
+    .entry a span { color: var(--accent); }
+    .empty { padding: 1.25rem; border: 1px dashed #566350; }
+    .reset { width: auto; cursor: pointer; }
+    footer { border-top: 1px solid var(--line); }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; padding-block: 1.45rem; color: var(--muted); font: .8rem/1.5 var(--mono); }
+    @media (max-width: 46rem) {
+      .hero-art { left: 33%; opacity: .52; }
+      .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .filters label:first-child { grid-column: 1 / -1; }
+    }
+    @media (max-width: 24rem) {
+      h1 { font-size: 3.1rem; }
+      .filters { grid-template-columns: 1fr; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#indice">Saltar al índice</a>
+  <header class="topbar" id="inicio">
+    <div class="wrap">
+      <a class="brand" href="#inicio"><span class="mark" aria-hidden="true">&gt;_</span> Tzayadet</a>
+      <a class="repo-link" href="https://github.com/tzayadet/CTF">Repositorio <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="titulo">
+      <div class="hero-art" aria-hidden="true"><div class="radar"></div></div>
+      <div class="wrap">
+        <div class="hero-copy">
+          <p class="eyebrow">CTF / Security Labs</p>
+          <h1 id="titulo">CTF <span>Write-ups</span></h1>
+          <p class="intro">Mis notas de retos CTF y laboratorios de seguridad. Qué observé, qué pruebas hice y qué aprendí de cada reto.</p>
+          <a class="cta" href="#indice">Explorar el índice <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="catalog wrap" id="indice" aria-labelledby="titulo-indice" tabindex="-1">
+      <div class="catalog-head">
+        <h2 id="titulo-indice">Índice de retos y laboratorios</h2>
+        <p class="count" id="resultados" role="status">22 entradas</p>
+      </div>
+      <div class="filters" id="filtros" hidden>
+        <label>Buscar
+          <input id="buscar" type="search" placeholder="Ej. RedR, audio, Linux" autocomplete="off" aria-controls="entradas">
+        </label>
+        <label>Categoría
+          <select id="categoria" aria-controls="entradas">
+            <option value="">Todas las categorías</option>
+              <option value="redr">RedR / Welcome</option>
+              <option value="reverse">Reverse</option>
+              <option value="dfir">DFIR</option>
+              <option value="linux">Linux</option>
+              <option value="windows">Windows</option>
+              <option value="web">Web</option>
+              <option value="red">Servicios de red</option>
+              <option value="ia">Seguridad de IA</option>
+              <option value="wifi">Wi-Fi</option>
+              <option value="simulacion">Simulación</option>
+              <option value="otros">Otros</option>
+          </select>
+        </label>
+        <label>Plataforma o contexto
+          <select id="plataforma" aria-controls="entradas">
+            <option value="">Todas las plataformas</option>
+            <option>Hackviser</option>
+            <option>Kahoot</option>
+            <option>Laboratorio</option>
+            <option>Lakera</option>
+            <option>No Country</option>
+            <option>OverTheWire</option>
+            <option>RedR</option>
+            <option>Six Hack Academy</option>
+            <option>VulnHub</option>
+            <option>WiFiChallenge Lab</option>
+          </select>
+        </label>
+      </div>
+      <ul class="entries" id="entradas">
+        <li class="entry" data-category="redr" data-platform="RedR">
+          <article>
+            <div class="entry-meta"><span>RedR / Welcome</span><span>RedR · 10 pts</span></div>
+            <h3>D</h3>
+            <p>Reto de bienvenida de la clasificación.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#d--10-puntos" aria-label="Leer D en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="reverse" data-platform="RedR">
+          <article>
+            <div class="entry-meta"><span>Reverse</span><span>RedR · 100 pts</span></div>
+            <h3>GD</h3>
+            <p>Análisis estático de un ejecutable ELF.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#gd--reverse--100-puntos" aria-label="Leer GD en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="dfir" data-platform="RedR">
+          <article>
+            <div class="entry-meta"><span>DFIR</span><span>RedR · 100 pts</span></div>
+            <h3>hu.man?</h3>
+            <p>Análisis de audio WAV y lectura de un espectrograma.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/261127%20RedRNoviembre.md#human--dfir--100-puntos" aria-label="Leer hu.man? en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="linux" data-platform="OverTheWire">
+          <article>
+            <div class="entry-meta"><span>Linux</span><span>OverTheWire</span></div>
+            <h3>Bandit</h3>
+            <p>Retos progresivos de terminal, permisos y fundamentos Linux.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Bandit.md" aria-label="Leer Bandit en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="linux" data-platform="Hackviser">
+          <article>
+            <div class="entry-meta"><span>Linux</span><span>Hackviser</span></div>
+            <h3>Captain Linux</h3>
+            <p>Enumeración y análisis en una máquina de laboratorio.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/CaptainLinux.md" aria-label="Leer Captain Linux en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="linux" data-platform="VulnHub">
+          <article>
+            <div class="entry-meta"><span>Linux</span><span>VulnHub</span></div>
+            <h3>Empire Breakout</h3>
+            <p>Reconocimiento y análisis de una máquina vulnerable de VulnHub.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/EmpireBreakout.md" aria-label="Leer Empire Breakout en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="linux" data-platform="VulnHub">
+          <article>
+            <div class="entry-meta"><span>Linux</span><span>VulnHub</span></div>
+            <h3>The Planets · Earth</h3>
+            <p>Notas de resolución de la máquina Earth.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/ThePlanetsEarth.md" aria-label="Leer The Planets · Earth en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="linux" data-platform="Laboratorio">
+          <article>
+            <div class="entry-meta"><span>Linux</span><span>Laboratorio</span></div>
+            <h3>Escalada en el Servidor</h3>
+            <p>Apuntes de acceso SSH y permisos en un servidor de prácticas.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/EscaladaEnServidor.md" aria-label="Leer Escalada en el Servidor en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="windows" data-platform="Hackviser">
+          <article>
+            <div class="entry-meta"><span>Windows</span><span>Hackviser</span></div>
+            <h3>Windows RDC</h3>
+            <p>Práctica de acceso remoto y administración en Windows.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Windows_RDC.md" aria-label="Leer Windows RDC en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="windows" data-platform="Hackviser">
+          <article>
+            <div class="entry-meta"><span>Windows</span><span>Hackviser</span></div>
+            <h3>Windows PowerShell</h3>
+            <p>Uso de PowerShell en un entorno de prácticas.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Windows_Powershell.md" aria-label="Leer Windows PowerShell en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="web" data-platform="Six Hack Academy">
+          <article>
+            <div class="entry-meta"><span>Web</span><span>Six Hack Academy</span></div>
+            <h3>EdgeCache</h3>
+            <p>Práctica de seguridad web centrada en el comportamiento de la caché.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/EdgeCache.md" aria-label="Leer EdgeCache en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="web" data-platform="Laboratorio">
+          <article>
+            <div class="entry-meta"><span>Web</span><span>Laboratorio</span></div>
+            <h3>Boolean-based SQL Injection</h3>
+            <p>Observaciones sobre consultas y respuestas booleanas.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/BooleanSQL_Injection.md" aria-label="Leer Boolean-based SQL Injection en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="web" data-platform="Hackviser">
+          <article>
+            <div class="entry-meta"><span>Web</span><span>Hackviser</span></div>
+            <h3>MySQL Query Gate</h3>
+            <p>Consultas MySQL y validación de entradas en un reto guiado.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/MySQL%20Query%20Gate.md" aria-label="Leer MySQL Query Gate en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="web" data-platform="Laboratorio">
+          <article>
+            <div class="entry-meta"><span>Web</span><span>Laboratorio</span></div>
+            <h3>Query Gate</h3>
+            <p>Laboratorio práctico sobre consultas web.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Query_Gate.md" aria-label="Leer Query Gate en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="web" data-platform="Laboratorio">
+          <article>
+            <div class="entry-meta"><span>Web</span><span>Laboratorio</span></div>
+            <h3>Secure Command</h3>
+            <p>Validación de entradas en una aplicación que ejecuta comandos.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Secure_Command.md" aria-label="Leer Secure Command en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="red" data-platform="Laboratorio">
+          <article>
+            <div class="entry-meta"><span>Servicios de red</span><span>Laboratorio</span></div>
+            <h3>ProFTPD CVE-2015-3306</h3>
+            <p>Análisis de una vulnerabilidad de ProFTPD en un entorno controlado.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/ProFTPD_CVE-2015-3306.md" aria-label="Leer ProFTPD CVE-2015-3306 en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="red" data-platform="Laboratorio">
+          <article>
+            <div class="entry-meta"><span>Servicios de red</span><span>Laboratorio</span></div>
+            <h3>Telnet Recon</h3>
+            <p>Reconocimiento de un servicio Telnet en laboratorio.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Telnet_Recon.md" aria-label="Leer Telnet Recon en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="ia" data-platform="Lakera">
+          <article>
+            <div class="entry-meta"><span>Seguridad de IA</span><span>Lakera</span></div>
+            <h3>Gandalf CTF AI</h3>
+            <p>Notas del CTF de Lakera sobre inyección de instrucciones.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Gandalf_CTF_AI.md" aria-label="Leer Gandalf CTF AI en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="wifi" data-platform="WiFiChallenge Lab">
+          <article>
+            <div class="entry-meta"><span>Wi-Fi</span><span>WiFiChallenge Lab</span></div>
+            <h3>WiFiChallenge Lab 2025</h3>
+            <p>Prácticas de análisis y seguridad de redes inalámbricas.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/PentestingCTF.md" aria-label="Leer WiFiChallenge Lab 2025 en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="simulacion" data-platform="No Country">
+          <article>
+            <div class="entry-meta"><span>Simulación</span><span>No Country</span></div>
+            <h3>No Country · Septiembre 2025</h3>
+            <p>Informe de una simulación formativa.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/NoCountrySim_Sep25.md" aria-label="Leer No Country · Septiembre 2025 en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="otros" data-platform="Laboratorio">
+          <article>
+            <div class="entry-meta"><span>Otros</span><span>Laboratorio</span></div>
+            <h3>Command Challenge</h3>
+            <p>Ejercicios de terminal y análisis de resultados.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/Command_Challenge.md" aria-label="Leer Command Challenge en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+        <li class="entry" data-category="otros" data-platform="Kahoot">
+          <article>
+            <div class="entry-meta"><span>Otros</span><span>Kahoot</span></div>
+            <h3>IT Challenge · Kahoot 2025</h3>
+            <p>Apuntes de la actividad formativa.</p>
+            <a href="https://github.com/tzayadet/CTF/blob/main/ITChallengeKahoot2025.md" aria-label="Leer IT Challenge · Kahoot 2025 en GitHub">Leer en GitHub <span aria-hidden="true">↗</span></a>
+          </article>
+        </li>
+      </ul>
+      <div class="empty" id="sin-resultados" hidden>
+        <p>No hay entradas que coincidan con la búsqueda y los filtros.</p>
+        <button class="reset" type="button" id="limpiar">Limpiar filtros</button>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap">
+      <span>Documentación personal de CTF y laboratorios autorizados</span>
+      <a href="https://github.com/tzayadet/CTF#readme">Leer el README en GitHub</a>
+    </div>
+  </footer>
+  <script>
+    const search = document.querySelector("#buscar");
+    const category = document.querySelector("#categoria");
+    const platform = document.querySelector("#plataforma");
+    const count = document.querySelector("#resultados");
+    const empty = document.querySelector("#sin-resultados");
+
+    function normalize(text) {
+      return text.toLocaleLowerCase("es").normalize("NFD").replace(/\p{Diacritic}/gu, "");
+    }
+
+    const entries = Array.from(document.querySelectorAll(".entry"), (element) => ({
+      element,
+      haystack: normalize(element.dataset.platform + " " + element.textContent)
+    }));
+
+    function renderResults() {
+      const terms = normalize(search.value.trim()).split(/\s+/).filter(Boolean);
+      let visible = 0;
+      for (const { element, haystack } of entries) {
+        const matches = (!category.value || element.dataset.category === category.value)
+          && (!platform.value || element.dataset.platform === platform.value)
+          && terms.every((term) => haystack.includes(term));
+        element.hidden = !matches;
+        visible += Number(matches);
+      }
+      count.textContent = visible === entries.length
+        ? entries.length + " entradas"
+        : visible + " de " + entries.length + " entradas";
+      empty.hidden = visible > 0;
+    }
+
+    search.addEventListener("input", renderResults);
+    category.addEventListener("change", renderResults);
+    platform.addEventListener("change", renderResults);
+    document.querySelector("#limpiar").addEventListener("click", () => {
+      search.value = "";
+      category.value = "";
+      platform.value = "";
+      search.focus();
+      renderResults();
+    });
+    document.querySelector("#filtros").hidden = false;
+    renderResults();
+  </script>
+</body>
+</html>
