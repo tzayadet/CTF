@@ -70,8 +70,8 @@ La columna Fecha recoge la del reto, el evento o el documento original.
 Participación de Tzayadet en la clasificación de RedReaper.
 
 <details>
-<summary>Ver clasificación</summary>
-<p><img src="docs/assets/redr-arachne.png" alt="Captura de RedReaper con el equipo Arachne, sus integrantes y los retos resueltos en la clasificación." width="700"></p>
+<summary>Ver certificado</summary>
+<p><img src="docs/assets/redreaper-certificate.jpg" alt="Certificado de participación de Tzayadet con Arachne en RedReaper Qualification 2026." width="700"></p>
 </details>
 
 ---
